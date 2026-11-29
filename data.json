@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T13:57:37+00:00",
-  "date_label": "Saturday, 28. November 2026",
+  "generated_at": "2026-11-29T13:59:34+00:00",
+  "date_label": "Sunday, 29. November 2026",
   "indices": {
     "status": "ok",
-    "error": "Teilweise nicht verfügbar: ^GDAXI",
+    "error": "Teilweise nicht verfügbar: ^GSPC",
     "data": [
       {
-        "name": "S&P 500",
-        "symbol": "^GSPC",
-        "price": 7297.4902,
-        "change_pct": 1.6
+        "name": "DAX",
+        "symbol": "^GDAXI",
+        "price": 25441.2402,
+        "change_pct": 0.9
       },
       {
         "name": "Nasdaq",
@@ -38,16 +38,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 53964,
-        "usd": 59071,
-        "change_24h_pct": -3.86
+        "eur": 54447,
+        "usd": 59620,
+        "change_24h_pct": 0.93
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1498.81,
-        "usd": 1640.65,
-        "change_24h_pct": -4.91
+        "eur": 1509.31,
+        "usd": 1652.7,
+        "change_24h_pct": 0.72
       }
     ]
   },
@@ -99,17 +99,41 @@
     "error": null,
     "data": [
       {
-        "title": "Hans-Werner Sinn: „Die fetten Jahre sind vorbei“",
-        "summary": "Der Ökonom Hans-Werner Sinn über Deutschlands Aufrüstung, Rente ohne Kinder, hohe Stromkosten, Eurobonds gegen französische Atomwaffen, den richtigen Umgang mit China und die Zukunft der Arbeit im Zeitalter der Künstlic…",
-        "link": "https://www.faz.net/aktuell/wirtschaft/die-fetten-jahre-sind-vorbei-hans-werner-sinn-ueber-die-zukunft-deutschlands-accg-201716573.html",
+        "title": "Entscheidungshilfe: Welche Heizung passt zu Ihrem Haus? Sieben Systeme im Vergleich",
+        "summary": "Anschaffung, Wartung, Brennstoffkosten: Lohnt sich der Umstieg auf ein neues Heizungsystem?",
+        "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/energie-heizung/so-koennen-sie-mit-der-richtigen-heizung-tausende-euro-sparen-201670616.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Juso-Bundeskongress: Heil verspricht Jusos Einsatz für SPD",
-        "summary": "Er ist der bisher einzige Kandidat für den SPD‑Parteivorsitz.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/juso-bundeskongress-heil-verspricht-jusos-werde-mich-um-spd-kuemmern/100273446.html",
+        "title": "+++ Iran-Krieg +++: Gespräch zwischen Eisenkot und Netanjahu abgebrochen",
+        "summary": "US-Militär beschießt Frachter im Golf von Oman +++ Netanjahu bietet Eisenkot abwechselnde Regierungsführung an +++ Siedlerangriffe im Westjordanland +++ Der Newsblog.",
+        "link": "https://www.handelsblatt.com/politik/international/iran-krieg-gespraech-zwischen-eisenkot-und-netanjahu-abgebrochen/100136895.html",
+        "source": "Handelsblatt",
+        "publisher": "Handelsblatt",
+        "category": ""
+      },
+      {
+        "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+        "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+        "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publisher": "BBC",
+        "category": ""
+      },
+      {
+        "title": "Palantir-Chef rechnet ab: „Wir können nicht investieren, wenn das Gegenüber ein Halbidiot ist“",
+        "summary": "Alex Karp kritisiert Deutschland und einige Nachbarländer scharf dafür, seine Sicherheitssoftware nicht einzusetzen und warnt vor einer ernsten Krise in Europa.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/palantir-chef-karp-wir-koennen-nicht-investieren-wenn-der-gegenueber-ein-halbidiot-ist-accg-201725705.html",
+        "source": "FAZ Wirtschaft",
+        "publisher": "FAZ",
+        "category": ""
+      },
+      {
+        "title": "+++ Politik +++: BSW-Landeschef verpasst Siegmund-Wahl – wegen Urlaubs",
+        "summary": "Umweltminister plädiert für Umbau des Rheins +++ Bundestag verabschiedet Haushaltsbegleitgesetz für 2027 +++ Klingbeil warnt Koalition vor Blockade bei Einkommensteuerentlastung +++ Der Newsblog.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/politik-bsw-landeschef-verpasst-siegmund-wahl-wegen-urlaubs/100137034.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
@@ -123,17 +147,17 @@
         "category": ""
       },
       {
-        "title": "Aussetzer von Musk: Ein Blackout eines unersetzlichen Milliardärs ohne Folgen",
-        "summary": "Elon Musk stammelt während einer Liveschaltung herum.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/elon-musk-stammelt-bei-tesla-premiere-ein-grund-zur-sorge-201719884.html",
+        "title": "Hans-Werner Sinn: „Die fetten Jahre sind vorbei“",
+        "summary": "Der Ökonom Hans-Werner Sinn über Deutschlands Aufrüstung, Rente ohne Kinder, hohe Stromkosten, Eurobonds gegen französische Atomwaffen, den richtigen Umgang mit China und die Zukunft der Arbeit im Zeitalter der Künstlic…",
+        "link": "https://www.faz.net/aktuell/wirtschaft/die-fetten-jahre-sind-vorbei-hans-werner-sinn-ueber-die-zukunft-deutschlands-accg-201716573.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Schweiz: Volksabstimmung könnte Rüstungsexporte erleichtern",
-        "summary": "Die Schweiz will von der Aufrüstung in Europa profitieren und dazu ihre Exportregeln lockern.",
-        "link": "https://www.handelsblatt.com/politik/international/schweiz-volksabstimmung-koennte-ruestungsexporte-erleichtern/100272916.html",
+        "title": "Kriegswaffen: Rusty Dagger, Maelstrom oder Black Cap: Deutsche Rüstungsunternehmen setzen auf Billig-Marschflugkörper",
+        "summary": "Schnell produzierte Abstandswaffen dominieren den Krieg um die Ukraine.",
+        "link": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-deutsche-firmen-wollen-billig-marschflugkoerper-auf-den-markt-bringen/100271611.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
@@ -145,30 +169,6 @@
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
-      },
-      {
-        "title": "Flussspat-Förderung: Das Energiewende-Kristall liegt im Berg südlich von Pforzheim",
-        "summary": "Das Bergwerk Käfersteige war jahrzehntelang ein Relikt – jetzt wird es zum Hoffnungsträger.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/pforzheimer-bergwerk-kaefersteige-flussspat-fuer-europas-energiewende-201715929.html",
-        "source": "FAZ Wirtschaft",
-        "publisher": "FAZ",
-        "category": ""
-      },
-      {
-        "title": "+++ Iran-Krieg +++: Verstoß gegen Blockade – US-Militär meldet Angriff auf Handelsschiff im Golf von Oman",
-        "summary": "Siedlerangriffe im Westjordanland +++ Huthi melden Angriffe im Jemen +++ Kuwait bestellt iranischen Botschafter ein +++ Iran meldet Explosion an Öltanker +++ Der Newsblog.",
-        "link": "https://www.handelsblatt.com/politik/international/iran-krieg-us-militaer-beschiesst-frachter-im-golf-von-oman/100136895.html",
-        "source": "Handelsblatt",
-        "publisher": "Handelsblatt",
-        "category": ""
-      },
-      {
-        "title": "UK to pay 'participation' fee to deliver EU deals",
-        "summary": "Details of the contribution towards EU running costs have been revealed in new legal documents.",
-        "link": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "publisher": "BBC",
-        "category": ""
       }
     ]
   },
@@ -177,28 +177,28 @@
     "error": null,
     "data": [
       {
-        "title": "Stanford scientists discover 3 hidden brain types behind ADHD and anxiety",
-        "summary": "An AI-powered analysis of thousands of children's brain scans has revealed three distinct brain types underlying ADHD and anxiety that do not neatly fit traditional diagnoses.",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
-        "source": "ScienceDaily – Neurowissenschaft",
+        "title": "This 345-million-year-old fossil had scientists fooled for decades",
+        "summary": "A famous 345-million-year-old fossil has turned out to be something entirely different from what scientists believed for decades.",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
+        "source": "ScienceDaily – Tiere",
         "publisher": "ScienceDaily",
-        "category": "Neurowissenschaft"
+        "category": "Biologie"
       },
       {
-        "title": "Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat",
-        "summary": "Nature, Published online: 27 November 2026; doi:10.1038/s41586-026-11411-9 Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat",
-        "link": "https://www.nature.com/articles/s41586-026-11411-9",
-        "source": "Nature News",
-        "publisher": "Nature",
-        "category": "Forschung"
-      },
-      {
-        "title": "Dinosaur Pulpit at Wat That Phra Aram in Tambon Nai Mueang, Thailand",
-        "summary": "In a Buddhist temple in the northeast of Thailand, not far from the border with Laos, one can find the World's Only Dinosaur Pulpit.",
-        "link": "https://www.atlasobscura.com/places/dinosaur-pulpit-at-wat-that-phra-aram",
+        "title": "Cimetière Marin de l'Herbaudière in Noirmoutier-en-l'Île, France",
+        "summary": "On the northwestern tip of France's Noirmoutier Island, behind the 19th-century Church of the Sacred Heart, a small cemetery overlooks the Atlantic Ocean.",
+        "link": "https://www.atlasobscura.com/places/cimetiere-marin-de-lherbaudiere",
         "source": "Atlas Obscura",
         "publisher": "Atlas Obscura",
         "category": "Entdeckung"
+      },
+      {
+        "title": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis",
+        "summary": "APOD Science APOD APOD: 2026 November 26 – Eye… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "link": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
+        "source": "NASA Breaking News",
+        "publisher": "NASA",
+        "category": "Raumfahrt"
       }
     ]
   }

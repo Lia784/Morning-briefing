@@ -1,39 +1,33 @@
 {
-  "generated_at": "2026-11-30T16:39:55+00:00",
-  "date_label": "Monday, 30. November 2026",
+  "generated_at": "2026-12-01T23:34:06+00:00",
+  "date_label": "Tuesday, 01. December 2026",
   "indices": {
     "status": "ok",
-    "error": null,
+    "error": "Teilweise nicht verfügbar: ^GSPC",
     "data": [
       {
         "name": "DAX",
         "symbol": "^GDAXI",
-        "price": 25415.3691,
-        "change_pct": -0.1
-      },
-      {
-        "name": "S&P 500",
-        "symbol": "^GSPC",
-        "price": 7321.9302,
-        "change_pct": 0.33
+        "price": 25373.6797,
+        "change_pct": -0.27
       },
       {
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24317.9473,
-        "change_pct": 0.78
+        "price": 24800.0469,
+        "change_pct": 1.31
       },
       {
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6105.4502,
-        "change_pct": 0.27
+        "price": 6092.0898,
+        "change_pct": 0.05
       },
       {
         "name": "Nikkei 225",
         "symbol": "^N225",
-        "price": 58711.1094,
-        "change_pct": 2.11
+        "price": 60070.75,
+        "change_pct": 2.32
       }
     ]
   },
@@ -44,16 +38,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 54154,
-        "usd": 58845,
-        "change_24h_pct": -1.21
+        "eur": 54918,
+        "usd": 59652,
+        "change_24h_pct": 0.42
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1502.15,
-        "usd": 1632.25,
-        "change_24h_pct": -1.07
+        "eur": 1530.88,
+        "usd": 1662.83,
+        "change_24h_pct": 0.15
       }
     ]
   },
@@ -64,38 +58,38 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.087,
-        "change_pct": -0.93
+        "price": 1.0864,
+        "change_pct": -0.64
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8348,
-        "change_pct": -0.25
+        "price": 0.8342,
+        "change_pct": -0.07
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9155,
-        "change_pct": -0.0
+        "price": 0.9198,
+        "change_pct": 0.57
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 159.703,
-        "change_pct": 0.26
+        "price": 160.724,
+        "change_pct": 0.73
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 173.556,
-        "change_pct": -0.67
+        "price": 174.554,
+        "change_pct": 0.06
       },
       {
         "name": "US 10Y Rendite",
         "symbol": "^TNX",
-        "price": 4.972,
-        "change_pct": 0.73,
+        "price": 5.054,
+        "change_pct": 2.66,
         "unit": "%"
       }
     ]
@@ -105,73 +99,73 @@
     "error": null,
     "data": [
       {
-        "title": "Wohnungskrise: „Ich habe immer sehr gute Mieter“",
-        "summary": "Bauministerin Verena Hubertz ist selbst Vermieterin.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/bauministerin-verena-hubertz-vermieterin-und-gegnerin-der-enteignung-accg-201717976.html",
+        "title": "Nvidia-Skandal: Nvidia-Chef: „Ich habe nicht geglaubt, dass Alice Huang eine Spionin ist“",
+        "summary": "Jensen Huang ist in Washington gelandet und sagt vor dem amerikanischen Kongress aus.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-sagt-vor-dem-kongress-aus-keine-spionage-keine-gesetzesverstoesse-201734475.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Energie: Koalition einigt sich bei Ökostrom und Netzpaket",
-        "summary": "Union und die SPD erzielen eine Einigung bei der EEG‑Novelle und bringen ein Netzpaket auf den Weg.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/energie-koalition-einigt-sich-bei-oekostrom-und-netzpaket/100273843.html",
+        "title": "Nachruf: Star-Investor Warren Buffett verstorben",
+        "summary": "Fans trauern um einen beispiellosen Unternehmer, der mit Berkshire Hathaway zu einem der reichsten Männer der Welt geworden ist und vielen Aktionären ebenfalls zu Wohlstand verholfen hat.",
+        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/warren-buffett-star-investor-warren-buffett-verstorben/100037165.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Should I fix my energy bill? Four things to consider as prices soar",
-        "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-        "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+        "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+        "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+        "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Hans-Werner Sinn: „Die fetten Jahre sind vorbei“",
-        "summary": "Der Ökonom Hans-Werner Sinn über Deutschlands Aufrüstung, Rente ohne Kinder, hohe Stromkosten, Eurobonds gegen französische Atomwaffen, den richtigen Umgang mit China und die Zukunft der Arbeit im Zeitalter der Künstlic…",
-        "link": "https://www.faz.net/aktuell/wirtschaft/die-fetten-jahre-sind-vorbei-hans-werner-sinn-ueber-die-zukunft-deutschlands-accg-201716573.html",
+        "title": "teurer Kompromiss: Eine halbe Sache rettet die Rente nicht",
+        "summary": "Mit dem Kompromiss haben beide Seiten ihr Gesicht gewahrt.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/rente-warum-der-kompromiss-nur-eine-halbe-sache-ist-201734234.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Spanien: Machtpoker in Madrid – wie viel Einfluss bekommt Vox?",
-        "summary": "Die Konservativen gewinnen die Wahl, brauchen aber die rechtspopulistische Vox.",
-        "link": "https://www.handelsblatt.com/politik/international/spanien-machtpoker-in-madrid-wie-viel-einfluss-bekommt-vox/100273746.html",
+        "title": "Investorenlegende: Warren Buffett stirbt im Alter von 96 Jahren",
+        "summary": "Der Berkshire-Chef war nicht nur einer der erfolgreichsten Investoren der heutigen Zeit.",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/investorenlegende-warren-buffett-stirbt-im-alter-von-96-jahren/100274269.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-        "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+        "title": "Ford to end car production in Germany after more than 100 years",
+        "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+        "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "RHeinmetall und F-35: Deutschlands Beitrag zum amerikanischen Kampfjet",
-        "summary": "Rheinmetall baut das „Herzstück“ für das amerikanische Kampfflugzeug F-35.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/rheinmetall-baut-das-herzstueck-der-f-35-in-deutschland-201729564.html",
+        "title": "Fachleute kritisieren Schwarz-Rot: Chefin der Wirtschaftsweisen: Kompromiss zur „Rente mit 63“ ist eine „Bankrotterklärung“",
+        "summary": "Union und SPD wollen die „Rente mit 63“ nicht abschaffen, sondern schrittweise reduzieren.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/schnitzer-nennt-reform-der-rente-mit-63-eine-bankrotterklaerung-201733982.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Geldanlage: „Rotation hat sich umgekehrt“: Auf diese Aktien abseits von KI setzen Profi-Investoren jetzt",
-        "summary": "Professionelle US-Anleger müssen vierteljährlich ihre Aktienbestände offenlegen.",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-auf-diese-aktien-abseits-von-ki-setzen-profi-investoren-derzeit/100271999.html",
+        "title": "Chemikalien: Bayer-Tochter Monsanto zahlt im PCB-Streit bis zu 67 Millionen Dollar an US-Bundesstaat",
+        "summary": "Mit dem Geld sollen die schädlichen polychlorierten Biphenyle (PCB) aus Gewässern des Bundesstaates entfernt werden.",
+        "link": "https://www.handelsblatt.com/unternehmen/chemikalien-bayer-tochter-monsanto-zahlt-im-pcb-streit-bis-zu-67-millionen-dollar-an-us-bundesstaat/100274266.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-        "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-        "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+        "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+        "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+        "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -183,28 +177,28 @@
     "error": null,
     "data": [
       {
-        "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology.",
-        "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-        "source": "MIT Technology Review",
-        "publisher": "MIT",
-        "category": "Technologie"
-      },
-      {
-        "title": "LSD and psilocybin leave surprisingly different marks on the brain",
-        "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized.",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
-        "source": "ScienceDaily – Gesundheit",
-        "publisher": "ScienceDaily",
-        "category": "Medizin"
-      },
-      {
-        "title": "Why big family feasts are good for your brain",
-        "summary": "The ancient habit of commensality can help keep your mind young and healthy",
-        "link": "https://www.bbc.com/future/article/20260825-why-eating-in-company-is-good-for-your-brain?ocid=global_future_rss",
+        "title": "Nine extraordinary images of nature in winter",
+        "summary": "See extraordinary images of the natural world gripped in ice, snow and frost",
+        "link": "https://www.bbc.com/future/article/20261127-nine-extraordinary-images-of-nature-in-winter?ocid=global_future_rss",
         "source": "BBC Future",
         "publisher": "BBC",
         "category": "Zukunft"
+      },
+      {
+        "title": "Warning: this product contains fluorocarbons",
+        "summary": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03726-4 The FDA proposes warning labels on products containing fluorocarbons and a reader shares a tip for keeping moisture out of thermometers, in our…",
+        "link": "https://www.nature.com/articles/d41586-026-03726-4",
+        "source": "Nature News",
+        "publisher": "Nature",
+        "category": "Forschung"
+      },
+      {
+        "title": "Alpenglow Bathes Himalayas in Gold",
+        "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+        "link": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+        "source": "NASA Breaking News",
+        "publisher": "NASA",
+        "category": "Raumfahrt"
       }
     ]
   }

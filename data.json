@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T04:42:02+00:00",
-  "date_label": "Thursday, 03. December 2026",
+  "generated_at": "2026-12-04T05:46:28+00:00",
+  "date_label": "Friday, 04. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -8,32 +8,32 @@
       {
         "name": "DAX",
         "symbol": "^GDAXI",
-        "price": 25801.2402,
-        "change_pct": 0.95
+        "price": 25812.6797,
+        "change_pct": 0.04
       },
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7401.2598,
-        "change_pct": -0.04
+        "price": 7405.98,
+        "change_pct": 0.06
       },
       {
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24689.0117,
-        "change_pct": -0.45
+        "price": 24773.0195,
+        "change_pct": 0.34
       },
       {
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6210.5898,
-        "change_pct": 1.19
+        "price": 6221.0098,
+        "change_pct": 0.17
       },
       {
         "name": "Nikkei 225",
         "symbol": "^N225",
-        "price": 61604.3516,
-        "change_pct": 1.6
+        "price": 60062.0195,
+        "change_pct": -2.51
       }
     ]
   },
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 54441,
-        "usd": 58866,
-        "change_24h_pct": -1.62
+        "eur": 47778,
+        "usd": 51635,
+        "change_24h_pct": -9.89
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1528.83,
-        "usd": 1653.07,
-        "change_24h_pct": -0.82
+        "eur": 1448.09,
+        "usd": 1564.99,
+        "change_24h_pct": -2.54
       }
     ]
   },
@@ -64,38 +64,38 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.0818,
-        "change_pct": -0.37
+        "price": 1.0811,
+        "change_pct": -0.31
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8343,
-        "change_pct": 0.0
+        "price": 0.8347,
+        "change_pct": 0.2
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9215,
-        "change_pct": 0.19
+        "price": 0.9201,
+        "change_pct": 0.02
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 160.812,
-        "change_pct": 0.06
+        "price": 160.759,
+        "change_pct": 0.11
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 173.921,
-        "change_pct": -0.33
+        "price": 173.776,
+        "change_pct": -0.21
       },
       {
         "name": "US 10Y Rendite",
         "symbol": "^TNX",
         "price": 5.076,
-        "change_pct": 0.44,
+        "change_pct": -0.0,
         "unit": "%"
       }
     ]
@@ -105,73 +105,73 @@
     "error": null,
     "data": [
       {
-        "title": "Bürokratieabbau: Bundesregierung kann auch Bürokratieabbau",
-        "summary": "Die Bundesregierung will das Leben einfacher machen: einfache Standards beim Bauen, einheitlicher Datenschutz, weniger Berichtspflichten.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/bundesregierung-vereinfacht-bauen-datenschutz-und-berichtspflichten-201737663.html",
+        "title": "Anhörung vor dem Senat: Die Demontage von Jensen Huang",
+        "summary": "Der Nvidia-Chef gibt vor dem Senat ein desaströses Bild ab und weckt weitere Zweifel an seiner Glaubwürdigkeit.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/die-demontage-von-jensen-huang-accg-201743172.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "+++ Ukraine-Krieg +++: Selenskyj bittet um mehr Flugabwehr – US-Freigabe fehlt",
-        "summary": "Bundesregierung plant wohl Milliarden-Paket für Weltraumwaffen +++ Trump: Russland wird bei G20-Gipfel vertreten sein +++ Der Newsblog.",
-        "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bittet-um-mehr-flugabwehr-us-freigabe-fehlt/27982126.html",
+        "title": "Elektromobilität: Zahlen Elektroautos bald mehr Kfz-Steuer als Verbrenner?",
+        "summary": "Mit dem Elektro-Boom verliert der Staat mehrere Milliarden Euro Kfz-Steuer.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/elektromobilitaet-zahlen-elektroautos-bald-mehr-kfz-steuer-als-verbrenner/100274996.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-        "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-        "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "F.A.Z. Exklusiv: Deutschlandchef verlässt Finanzinvestor Permira",
-        "summary": "Das Private-Equity-Haus war schon an Hugo Boss und TeamViewer beteiligt und besitzt den Makler Engel & Völkers.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/f-a-z-exklusiv-deutschlandchef-verlaesst-finanzinvestor-permira-201735389.html",
+        "title": "Anhörung im Senat: Jensen Huang: „Ich habe nicht verraten, dass ich Sex mit Alice hatte“",
+        "summary": "Der Nvidia-Chef wird in einer Anhörung vor dem Senat scharf attackiert.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Präsidentschaftswahl: „Frankreichs Milei“ – Dieser Mann gefährdet Le Pens Triumph",
-        "summary": "Noch im Frühjahr galt der ultraliberale Präsidentschaftskandidat David Lisnard als chancenlos, jetzt jedoch gelingt ihm eine fulminante Aufholjagd.",
-        "link": "https://www.handelsblatt.com/politik/international/praesidentenwahl-frankreichs-milei-dieser-mann-gefaehrdet-le-pens-triumph/100272081.html",
+        "title": "Börse am 4. Dezember: Sechs Punkte, die für Anleger heute wichtig sind",
+        "summary": "Vor der Fed-Sitzung in der kommenden Woche halten sich Anlegerinnen und Anleger zurück.",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
-        "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
+        "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
         "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Versorgungssicherheit: Neue Regeln für die nächste Energiekrise",
-        "summary": "Wer bekommt in der Krise Strom und wer nicht?",
-        "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/wie-die-eu-der-naechsten-energiekrise-vorbeugen-will-201737501.html",
+        "title": "Humanoide Roboter: Nähen für die Roboter",
+        "summary": "Massenhaft sammelt die Industrie Videos von Menschen bei der Arbeit.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/wie-indiens-naeherinnen-humanoide-roboter-trainieren-die-ihre-jobs-ersetzen-sollen-201696048.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Immobilien: Hohe Kosten und weniger Interesse am Klimawandel: Ist ökologisches Bauen out?",
-        "summary": "In der Baubranche ist eine gewisse Ernüchterung eingekehrt.",
-        "link": "https://www.handelsblatt.com/unternehmen/industrie/immobilien-nachhaltiges-bauen-ist-definitiv-nicht-out/100271518.html",
+        "title": "Nikkei, Topix, CSI 300: Asiens Börsen im Minus – KI-Sorgen und Warten auf US-Jobdaten belasten",
+        "summary": "Vor der Veröffentlichung der wichtigen US-Arbeitsmarktdaten agieren Anleger vorsichtig.",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-im-minus-ki-sorgen-und-warten-auf-us-jobdaten-belasten/100274981.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-        "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
-        "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+        "title": "Bitcoin hits two-year low over AI encryption fears",
+        "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+        "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -183,28 +183,28 @@
     "error": null,
     "data": [
       {
-        "title": "Hear, Hear to Long Ears: These 15 Furry Photos of Adorable Rabbits and Hares Will Have You Leaping for Leporidae",
-        "summary": "The images from Smithsonian Magazine Photo Contest show the mammalian species and their twitching noses at their cutest",
-        "link": "https://www.smithsonianmag.com/science-nature/hear-hear-to-long-ears-these-15-furry-photos-of-adorable-rabbits-and-hares-will-have-you-leaping-for-leporidae-180989824/",
-        "source": "Smithsonian",
-        "publisher": "Smithsonian",
-        "category": "Wissenschaft"
+        "title": "Discover Prague’s Hidden Secrets",
+        "summary": "Since A.D.",
+        "link": "https://www.atlasobscura.com/articles/discover-prague-hidden-secrets",
+        "source": "Atlas Obscura",
+        "publisher": "Atlas Obscura",
+        "category": "Entdeckung"
       },
       {
-        "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
-        "summary": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal.",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
-        "source": "ScienceDaily – Gesundheit",
+        "title": "2,200-year-old Roman shipwreck reveals an ingenious waterproofing trick",
+        "summary": "A 2,200-year-old Roman shipwreck has revealed sophisticated waterproofing techniques involving pine tar and beeswax.",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261123232342.htm",
+        "source": "ScienceDaily – Archäologie",
         "publisher": "ScienceDaily",
-        "category": "Medizin"
+        "category": "Archäologie"
       },
       {
-        "title": "Ice-age France witnessed various population influxes",
-        "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03289-4 Genetic analysis of six individuals who lived around 23,000–13,000 years ago in what is now France has revealed that people from Southern Europe…",
-        "link": "https://www.nature.com/articles/d41586-026-03289-4",
-        "source": "Nature News",
-        "publisher": "Nature",
-        "category": "Forschung"
+        "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+        "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov.",
+        "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+        "source": "NASA Breaking News",
+        "publisher": "NASA",
+        "category": "Raumfahrt"
       }
     ]
   }

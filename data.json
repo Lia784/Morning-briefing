@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T05:46:28+00:00",
-  "date_label": "Friday, 04. December 2026",
+  "generated_at": "2026-12-05T14:04:06+00:00",
+  "date_label": "Saturday, 05. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -8,32 +8,32 @@
       {
         "name": "DAX",
         "symbol": "^GDAXI",
-        "price": 25812.6797,
-        "change_pct": 0.04
+        "price": 25917.0508,
+        "change_pct": 0.4
       },
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7405.98,
-        "change_pct": 0.06
+        "price": 7297.0698,
+        "change_pct": -1.47
       },
       {
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24773.0195,
-        "change_pct": 0.34
+        "price": 24186.7793,
+        "change_pct": -2.37
       },
       {
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6221.0098,
-        "change_pct": 0.17
+        "price": 6201.54,
+        "change_pct": -0.31
       },
       {
         "name": "Nikkei 225",
         "symbol": "^N225",
-        "price": 60062.0195,
-        "change_pct": -2.51
+        "price": 59944.7305,
+        "change_pct": -2.7
       }
     ]
   },
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 47778,
-        "usd": 51635,
-        "change_24h_pct": -9.89
+        "eur": 39161,
+        "usd": 42404,
+        "change_24h_pct": -18.29
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1448.09,
-        "usd": 1564.99,
-        "change_24h_pct": -2.54
+        "eur": 1197.21,
+        "usd": 1296.34,
+        "change_24h_pct": -17.97
       }
     ]
   },
@@ -64,38 +64,38 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.0811,
-        "change_pct": -0.31
+        "price": 1.0813,
+        "change_pct": -0.29
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8347,
-        "change_pct": 0.2
+        "price": 0.8339,
+        "change_pct": 0.11
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9201,
-        "change_pct": 0.02
+        "price": 0.9231,
+        "change_pct": 0.1
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 160.759,
-        "change_pct": 0.11
+        "price": 160.935,
+        "change_pct": 0.22
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 173.776,
-        "change_pct": -0.21
+        "price": 173.25,
+        "change_pct": -0.44
       },
       {
         "name": "US 10Y Rendite",
         "symbol": "^TNX",
-        "price": 5.076,
-        "change_pct": -0.0,
+        "price": 5.022,
+        "change_pct": -1.06,
         "unit": "%"
       }
     ]
@@ -105,73 +105,73 @@
     "error": null,
     "data": [
       {
-        "title": "Anhörung vor dem Senat: Die Demontage von Jensen Huang",
-        "summary": "Der Nvidia-Chef gibt vor dem Senat ein desaströses Bild ab und weckt weitere Zweifel an seiner Glaubwürdigkeit.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/die-demontage-von-jensen-huang-accg-201743172.html",
+        "title": "Hans-Werner Sinn: „Die fetten Jahre sind vorbei“",
+        "summary": "Der Ökonom Hans-Werner Sinn über Deutschlands Aufrüstung, Rente ohne Kinder, hohe Stromkosten, Eurobonds gegen französische Atomwaffen, den richtigen Umgang mit China und die Zukunft der Arbeit im Zeitalter der Künstlic…",
+        "link": "https://www.faz.net/aktuell/wirtschaft/die-fetten-jahre-sind-vorbei-hans-werner-sinn-ueber-die-zukunft-deutschlands-accg-201716573.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Elektromobilität: Zahlen Elektroautos bald mehr Kfz-Steuer als Verbrenner?",
-        "summary": "Mit dem Elektro-Boom verliert der Staat mehrere Milliarden Euro Kfz-Steuer.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/elektromobilitaet-zahlen-elektroautos-bald-mehr-kfz-steuer-als-verbrenner/100274996.html",
+        "title": "Nachlassplanung: Nachlassplanung: Wie das Erbe auch in einer Patchwork-Familie bei den Richtigen landet",
+        "summary": "In Familien mit Kindern aus früheren Partnerschaften verteilt die gesetzliche Erbfolge das Vermögen oft anders, als Partner es sich wünschen.",
+        "link": "https://www.handelsblatt.com/finanzen/vorsorge/nachlass-wie-das-erbe-trotz-patchwork-familie-bei-den-richtigen-landet/100272925.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+        "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Anhörung im Senat: Jensen Huang: „Ich habe nicht verraten, dass ich Sex mit Alice hatte“",
-        "summary": "Der Nvidia-Chef wird in einer Anhörung vor dem Senat scharf attackiert.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html",
+        "title": "Philippe Aghion: „Das Problem sind Sozialdemokraten, die nicht liefern“",
+        "summary": "Der Wirtschaftsnobelpreisträger Philippe Aghion spricht über den Aufstieg der Populisten in Deutschland und Frankreich, höhere Steuern für Reiche und seine Kindheit mit Karl Lagerfeld.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/philippe-aghion-das-problem-sind-sozialdemokraten-die-nicht-liefern-accg-201721544.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Börse am 4. Dezember: Sechs Punkte, die für Anleger heute wichtig sind",
-        "summary": "Vor der Fed-Sitzung in der kommenden Woche halten sich Anlegerinnen und Anleger zurück.",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
+        "title": "Kryptowährung: Panik am Kryptomarkt – Bitcoin fällt zeitweise unter 41.000 Dollar",
+        "summary": "Die Verunsicherung am Kryptomarkt ist so groß wie lange nicht mehr.",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-        "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Humanoide Roboter: Nähen für die Roboter",
-        "summary": "Massenhaft sammelt die Industrie Videos von Menschen bei der Arbeit.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/wie-indiens-naeherinnen-humanoide-roboter-trainieren-die-ihre-jobs-ersetzen-sollen-201696048.html",
+        "title": "Kosten des Alltags: Die blinden Flecken der Bezahlbarkeitsdebatte",
+        "summary": "Viele Menschen klagen über Kaufkraftverluste und wollen sparen.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/kaufkraft-in-deutschland-warum-das-gefuehl-sich-weniger-leisten-zu-koennen-real-ist-accg-201716267.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Nikkei, Topix, CSI 300: Asiens Börsen im Minus – KI-Sorgen und Warten auf US-Jobdaten belasten",
-        "summary": "Vor der Veröffentlichung der wichtigen US-Arbeitsmarktdaten agieren Anleger vorsichtig.",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-im-minus-ki-sorgen-und-warten-auf-us-jobdaten-belasten/100274981.html",
+        "title": "Neuaufstellung: Sepp Müller neuer CDU-Landeschef in Sachsen-Anhalt",
+        "summary": "Nach der deutlichen Niederlage bei der Landtagswahl stellt die CDU in Sachsen-Anhalt ihre Führung neu auf.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/neuaufstellung-sepp-mueller-neuer-cdu-landeschef-in-sachsen-anhalt/100275331.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Bitcoin hits two-year low over AI encryption fears",
-        "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-        "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+        "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+        "summary": "Economists had expected the economy to add 90,000 in the month.",
+        "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -183,25 +183,25 @@
     "error": null,
     "data": [
       {
-        "title": "Discover Prague’s Hidden Secrets",
-        "summary": "Since A.D.",
-        "link": "https://www.atlasobscura.com/articles/discover-prague-hidden-secrets",
-        "source": "Atlas Obscura",
-        "publisher": "Atlas Obscura",
-        "category": "Entdeckung"
-      },
-      {
-        "title": "2,200-year-old Roman shipwreck reveals an ingenious waterproofing trick",
-        "summary": "A 2,200-year-old Roman shipwreck has revealed sophisticated waterproofing techniques involving pine tar and beeswax.",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261123232342.htm",
-        "source": "ScienceDaily – Archäologie",
+        "title": "Earth’s soil is worth $325 trillion, but we’re treating it like dirt",
+        "summary": "Earth’s soil is a vast, interconnected planetary system worth an estimated $325 trillion, yet it lacks the international protections given to the oceans and atmosphere.",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261129014718.htm",
+        "source": "ScienceDaily – Geowissenschaften",
         "publisher": "ScienceDaily",
-        "category": "Archäologie"
+        "category": "Erde"
       },
       {
-        "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-        "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov.",
-        "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+        "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+        "summary": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+        "link": "https://www.nature.com/articles/s41586-026-11503-6",
+        "source": "Nature News",
+        "publisher": "Nature",
+        "category": "Forschung"
+      },
+      {
+        "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+        "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
         "source": "NASA Breaking News",
         "publisher": "NASA",
         "category": "Raumfahrt"

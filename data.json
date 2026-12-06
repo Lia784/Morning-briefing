@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T14:04:06+00:00",
-  "date_label": "Saturday, 05. December 2026",
+  "generated_at": "2026-12-06T14:14:23+00:00",
+  "date_label": "Sunday, 06. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 39161,
-        "usd": 42404,
-        "change_24h_pct": -18.29
+        "eur": 42455,
+        "usd": 45974,
+        "change_24h_pct": 6.5
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1197.21,
-        "usd": 1296.34,
-        "change_24h_pct": -17.97
+        "eur": 1311.7,
+        "usd": 1420.44,
+        "change_24h_pct": 7.82
       }
     ]
   },
@@ -105,25 +105,25 @@
     "error": null,
     "data": [
       {
-        "title": "Hans-Werner Sinn: „Die fetten Jahre sind vorbei“",
-        "summary": "Der Ökonom Hans-Werner Sinn über Deutschlands Aufrüstung, Rente ohne Kinder, hohe Stromkosten, Eurobonds gegen französische Atomwaffen, den richtigen Umgang mit China und die Zukunft der Arbeit im Zeitalter der Künstlic…",
-        "link": "https://www.faz.net/aktuell/wirtschaft/die-fetten-jahre-sind-vorbei-hans-werner-sinn-ueber-die-zukunft-deutschlands-accg-201716573.html",
+        "title": "Bürokratie abgebaut: Amerikas geheimnisvolle Kraft zur Erneuerung",
+        "summary": "Die USA sollte man niemals abschreiben.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/usa-warum-man-niemals-gegen-amerika-wetten-sollte-accg-201743100.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Nachlassplanung: Nachlassplanung: Wie das Erbe auch in einer Patchwork-Familie bei den Richtigen landet",
-        "summary": "In Familien mit Kindern aus früheren Partnerschaften verteilt die gesetzliche Erbfolge das Vermögen oft anders, als Partner es sich wünschen.",
-        "link": "https://www.handelsblatt.com/finanzen/vorsorge/nachlass-wie-das-erbe-trotz-patchwork-familie-bei-den-richtigen-landet/100272925.html",
+        "title": "Deep Read: Magdeburger Zeitenwende",
+        "summary": "Mit der Ministerpräsidentenwahl in Sachsen-Anhalt dürfte mit der AfD erstmals eine als rechtsextrem eingestufte Partei die Regierung stellen.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-afd-vor-regierungsuebernahme-magdeburger-zeitenwende/100274211.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-        "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-        "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+        "title": "Business secretary warns against laws to slow AI development",
+        "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+        "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -137,41 +137,41 @@
         "category": ""
       },
       {
-        "title": "Kryptowährung: Panik am Kryptomarkt – Bitcoin fällt zeitweise unter 41.000 Dollar",
-        "summary": "Die Verunsicherung am Kryptomarkt ist so groß wie lange nicht mehr.",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html",
+        "title": "Staatsfinanzen: Griechenlands als Lehrmeister: Rumänien holt sich Rat bei früheren Pleitekandidaten",
+        "summary": "Die Regierung in Bukarest will das Haushaltsdefizit mit griechischem Know-how reduzieren.",
+        "link": "https://www.handelsblatt.com/politik/international/haushalt-rumaenien-holt-sich-in-finanzfragen-rat-in-griechenland/100275351.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+        "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+        "summary": "Big Tech allied itself with Trump's Republicans.",
+        "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Kosten des Alltags: Die blinden Flecken der Bezahlbarkeitsdebatte",
-        "summary": "Viele Menschen klagen über Kaufkraftverluste und wollen sparen.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/kaufkraft-in-deutschland-warum-das-gefuehl-sich-weniger-leisten-zu-koennen-real-ist-accg-201716267.html",
+        "title": "Daten erbeutet: Snipes berichtet über IT-Sicherheitsvorfall",
+        "summary": "Kunden des Bekleidungshändlers könnten von einem Angriff auf die IT betroffen sein.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/snipes-berichtet-ueber-it-sicherheitsvorfall-accg-201749511.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Neuaufstellung: Sepp Müller neuer CDU-Landeschef in Sachsen-Anhalt",
-        "summary": "Nach der deutlichen Niederlage bei der Landtagswahl stellt die CDU in Sachsen-Anhalt ihre Führung neu auf.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/neuaufstellung-sepp-mueller-neuer-cdu-landeschef-in-sachsen-anhalt/100275331.html",
+        "title": "Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind",
+        "summary": "Anleihen aus Emerging Markets bieten einen Renditeaufschlag gegenüber US‑Titeln, und Experten setzen auf künftige Kurschancen.",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-warum-schwellenlaenderanleihen-wieder-attraktiv-sind/100269799.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-        "summary": "Economists had expected the economy to add 90,000 in the month.",
-        "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+        "title": "Do you need a back-up bank account? Why millions of people already have one",
+        "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+        "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -180,31 +180,31 @@
   },
   "niche_news": {
     "status": "ok",
-    "error": null,
+    "error": "Quellen nicht erreichbar: BBC Future",
     "data": [
       {
-        "title": "Earth’s soil is worth $325 trillion, but we’re treating it like dirt",
-        "summary": "Earth’s soil is a vast, interconnected planetary system worth an estimated $325 trillion, yet it lacks the international protections given to the oceans and atmosphere.",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261129014718.htm",
-        "source": "ScienceDaily – Geowissenschaften",
+        "title": "A tiny electronic device that learns like the brain could transform AI",
+        "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity.",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+        "source": "ScienceDaily – Neurowissenschaft",
         "publisher": "ScienceDaily",
-        "category": "Erde"
+        "category": "Neurowissenschaft"
       },
       {
-        "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-        "summary": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-        "link": "https://www.nature.com/articles/s41586-026-11503-6",
+        "title": "What the world’s biggest AI research conference reveals about the future of the field",
+        "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8 As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
+        "link": "https://www.nature.com/articles/d41586-026-02726-8",
         "source": "Nature News",
         "publisher": "Nature",
         "category": "Forschung"
       },
       {
-        "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-        "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-        "source": "NASA Breaking News",
-        "publisher": "NASA",
-        "category": "Raumfahrt"
+        "title": "Julian’s Bower Medieval Labyrinth in Alkborough, England",
+        "summary": "Perched on the edge of the Lincolnshire Wolds overlooking the meeting of the River Trent and Humber, Julian’s Bower is a rare surviving medieval turf labyrinth, around 13 metres across with a single winding path passing…",
+        "link": "https://www.atlasobscura.com/places/julian-s-bower-medieval-labyrinth",
+        "source": "Atlas Obscura",
+        "publisher": "Atlas Obscura",
+        "category": "Entdeckung"
       }
     ]
   }

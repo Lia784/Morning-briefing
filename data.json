@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T14:14:23+00:00",
-  "date_label": "Sunday, 06. December 2026",
+  "generated_at": "2026-12-07T16:44:23+00:00",
+  "date_label": "Monday, 07. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -8,26 +8,26 @@
       {
         "name": "DAX",
         "symbol": "^GDAXI",
-        "price": 25917.0508,
-        "change_pct": 0.4
+        "price": 25797.1094,
+        "change_pct": -0.46
       },
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7297.0698,
-        "change_pct": -1.47
+        "price": 7216.4399,
+        "change_pct": -1.1
       },
       {
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24186.7793,
-        "change_pct": -2.37
+        "price": 23790.2227,
+        "change_pct": -1.64
       },
       {
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6201.54,
-        "change_pct": -0.31
+        "price": 6187.9502,
+        "change_pct": -0.22
       },
       {
         "name": "Nikkei 225",
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 42455,
-        "usd": 45974,
-        "change_24h_pct": 6.5
+        "eur": 43569,
+        "usd": 47341,
+        "change_24h_pct": 1.03
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1311.7,
-        "usd": 1420.44,
-        "change_24h_pct": 7.82
+        "eur": 1338.03,
+        "usd": 1453.88,
+        "change_24h_pct": -0.35
       }
     ]
   },
@@ -64,38 +64,38 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.0813,
-        "change_pct": -0.29
+        "price": 1.087,
+        "change_pct": 0.52
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8339,
-        "change_pct": 0.11
+        "price": 0.8363,
+        "change_pct": 0.29
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9231,
-        "change_pct": 0.1
+        "price": 0.9262,
+        "change_pct": 0.44
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 160.935,
-        "change_pct": 0.22
+        "price": 160.332,
+        "change_pct": -0.37
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 173.25,
-        "change_pct": -0.44
+        "price": 174.224,
+        "change_pct": 0.12
       },
       {
         "name": "US 10Y Rendite",
         "symbol": "^TNX",
-        "price": 5.022,
-        "change_pct": -1.06,
+        "price": 5.004,
+        "change_pct": -0.36,
         "unit": "%"
       }
     ]
@@ -105,73 +105,73 @@
     "error": null,
     "data": [
       {
-        "title": "Bürokratie abgebaut: Amerikas geheimnisvolle Kraft zur Erneuerung",
-        "summary": "Die USA sollte man niemals abschreiben.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/usa-warum-man-niemals-gegen-amerika-wetten-sollte-accg-201743100.html",
+        "title": "Kolumne „Hanks Welt“: Ewiges Leben, aber ohne Kinder",
+        "summary": "Selbst in Entwicklungsländern bekommen die Menschen weniger Nachwuchs.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/hanks-welt/geburtenrueckgang-weltweit-warum-immer-weniger-menschen-kinder-wollen-accg-201741113.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Deep Read: Magdeburger Zeitenwende",
-        "summary": "Mit der Ministerpräsidentenwahl in Sachsen-Anhalt dürfte mit der AfD erstmals eine als rechtsextrem eingestufte Partei die Regierung stellen.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-afd-vor-regierungsuebernahme-magdeburger-zeitenwende/100274211.html",
+        "title": "Energie: Warum ein Wärmeversorger Millionen Kubikmeter Fels aushöhlt",
+        "summary": "In Finnland arbeitet ein Versorgungsunternehmen daran, günstige Energie aus dem Sommer für die kalten Monate zu speichern – in riesigen Hohlräumen in der Erde.",
+        "link": "https://www.handelsblatt.com/unternehmen/energie/energie-warum-ein-waermeversorger-millionen-kubikmeter-fels-aushoehlt/100273672.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Business secretary warns against laws to slow AI development",
-        "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-        "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+        "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+        "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+        "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Philippe Aghion: „Das Problem sind Sozialdemokraten, die nicht liefern“",
-        "summary": "Der Wirtschaftsnobelpreisträger Philippe Aghion spricht über den Aufstieg der Populisten in Deutschland und Frankreich, höhere Steuern für Reiche und seine Kindheit mit Karl Lagerfeld.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/philippe-aghion-das-problem-sind-sozialdemokraten-die-nicht-liefern-accg-201721544.html",
+        "title": "Meta, Google & Co: Wenn KI-Agenten Persönlichkeitsprofile erstellen",
+        "summary": "Künstliche Intelligenz kann E-Mails auswerten und Formulare ausfüllen.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/meta-google-co-kollidieren-ki-agenten-mit-dem-datenschutz-201728228.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Staatsfinanzen: Griechenlands als Lehrmeister: Rumänien holt sich Rat bei früheren Pleitekandidaten",
-        "summary": "Die Regierung in Bukarest will das Haushaltsdefizit mit griechischem Know-how reduzieren.",
-        "link": "https://www.handelsblatt.com/politik/international/haushalt-rumaenien-holt-sich-in-finanzfragen-rat-in-griechenland/100275351.html",
+        "title": "Ministerpräsidenten-Wahl: Wahlgänge, Überläufer, Neuwahlen: Alle Szenarien zur Entscheidung in Sachsen-Anhalt",
+        "summary": "Wie stehen die Chancen, dass Ulrich Siegmund am Dienstag als erster AfD-Ministerpräsident verhindert wird?",
+        "link": "https://www.handelsblatt.com/politik/deutschland/ministerpraesidenten-wahl-alle-szenarien-zur-entscheidung-in-sachsen-anhalt/100275721.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-        "summary": "Big Tech allied itself with Trump's Republicans.",
-        "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+        "title": "Warning ticket prices will rise if more budget airlines collapse",
+        "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+        "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Daten erbeutet: Snipes berichtet über IT-Sicherheitsvorfall",
-        "summary": "Kunden des Bekleidungshändlers könnten von einem Angriff auf die IT betroffen sein.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/snipes-berichtet-ueber-it-sicherheitsvorfall-accg-201749511.html",
+        "title": "Betriebsrat alarmiert: Audi will weitere 12.500 Stellen streichen",
+        "summary": "Die Marke mit den vier Ringen beschließt ihre neue US-Fabrik und verhandelt über weitere Einsparungen.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/audi-will-weitere-12-500-stellen-streichen-lichtblick-fuer-neckarsulm-201752541.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Geldanlage: Warum Schwellenländeranleihen wieder attraktiv sind",
-        "summary": "Anleihen aus Emerging Markets bieten einen Renditeaufschlag gegenüber US‑Titeln, und Experten setzen auf künftige Kurschancen.",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-warum-schwellenlaenderanleihen-wieder-attraktiv-sind/100269799.html",
+        "title": "Dax aktuell: Dax dreht leicht ins Minus – und entfernt sich von 26.000-Punkte-Marke",
+        "summary": "Bisher ist der Börsenmonat Dezember für Anleger am deutschen Aktienmarkt erfolgreich.",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-dreht-leicht-ins-minus-und-entfernt-sich-von-26.000-punkte-marke/100275554.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Do you need a back-up bank account? Why millions of people already have one",
-        "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
-        "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+        "title": "New 23-hour-a-day Wall Street trading kicks off",
+        "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+        "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -180,31 +180,31 @@
   },
   "niche_news": {
     "status": "ok",
-    "error": "Quellen nicht erreichbar: BBC Future",
+    "error": null,
     "data": [
       {
-        "title": "A tiny electronic device that learns like the brain could transform AI",
-        "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity.",
-        "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-        "source": "ScienceDaily – Neurowissenschaft",
+        "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+        "summary": "Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old.",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+        "source": "ScienceDaily – Archäologie",
         "publisher": "ScienceDaily",
-        "category": "Neurowissenschaft"
+        "category": "Archäologie"
       },
       {
-        "title": "What the world’s biggest AI research conference reveals about the future of the field",
-        "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8 As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
-        "link": "https://www.nature.com/articles/d41586-026-02726-8",
+        "title": "Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
+        "summary": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11515-2 Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
+        "link": "https://www.nature.com/articles/s41586-026-11515-2",
         "source": "Nature News",
         "publisher": "Nature",
         "category": "Forschung"
       },
       {
-        "title": "Julian’s Bower Medieval Labyrinth in Alkborough, England",
-        "summary": "Perched on the edge of the Lincolnshire Wolds overlooking the meeting of the River Trent and Humber, Julian’s Bower is a rare surviving medieval turf labyrinth, around 13 metres across with a single winding path passing…",
-        "link": "https://www.atlasobscura.com/places/julian-s-bower-medieval-labyrinth",
-        "source": "Atlas Obscura",
-        "publisher": "Atlas Obscura",
-        "category": "Entdeckung"
+        "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+        "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+        "link": "https://science.nasa.gov/image-article/apod-2026-december-5-messengers-first-day/",
+        "source": "NASA Breaking News",
+        "publisher": "NASA",
+        "category": "Raumfahrt"
       }
     ]
   }

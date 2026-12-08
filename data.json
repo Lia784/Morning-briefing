@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T16:44:23+00:00",
-  "date_label": "Monday, 07. December 2026",
+  "generated_at": "2026-12-08T16:21:06+00:00",
+  "date_label": "Tuesday, 08. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -8,32 +8,32 @@
       {
         "name": "DAX",
         "symbol": "^GDAXI",
-        "price": 25797.1094,
-        "change_pct": -0.46
+        "price": 25686.1992,
+        "change_pct": -0.44
       },
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7216.4399,
-        "change_pct": -1.1
+        "price": 7212.6299,
+        "change_pct": -0.14
       },
       {
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 23790.2227,
-        "change_pct": -1.64
+        "price": 23821.3867,
+        "change_pct": -0.02
       },
       {
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6187.9502,
-        "change_pct": -0.22
+        "price": 6166.75,
+        "change_pct": -0.35
       },
       {
         "name": "Nikkei 225",
         "symbol": "^N225",
-        "price": 59944.7305,
-        "change_pct": -2.7
+        "price": 59623.3594,
+        "change_pct": -0.54
       }
     ]
   },
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 43569,
-        "usd": 47341,
-        "change_24h_pct": 1.03
+        "eur": 42702,
+        "usd": 46417,
+        "change_24h_pct": -3.1
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1338.03,
-        "usd": 1453.88,
-        "change_24h_pct": -0.35
+        "eur": 1301.41,
+        "usd": 1414.61,
+        "change_24h_pct": -3.79
       }
     ]
   },
@@ -64,38 +64,38 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.087,
-        "change_pct": 0.52
+        "price": 1.0874,
+        "change_pct": 0.49
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8363,
-        "change_pct": 0.29
+        "price": 0.8359,
+        "change_pct": 0.3
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9262,
-        "change_pct": 0.44
+        "price": 0.9286,
+        "change_pct": 0.54
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 160.332,
-        "change_pct": -0.37
+        "price": 160.601,
+        "change_pct": -0.09
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 174.224,
-        "change_pct": 0.12
+        "price": 174.612,
+        "change_pct": 0.39
       },
       {
         "name": "US 10Y Rendite",
         "symbol": "^TNX",
-        "price": 5.004,
-        "change_pct": -0.36,
+        "price": 4.967,
+        "change_pct": -0.74,
         "unit": "%"
       }
     ]
@@ -105,73 +105,73 @@
     "error": null,
     "data": [
       {
-        "title": "Kolumne „Hanks Welt“: Ewiges Leben, aber ohne Kinder",
-        "summary": "Selbst in Entwicklungsländern bekommen die Menschen weniger Nachwuchs.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/hanks-welt/geburtenrueckgang-weltweit-warum-immer-weniger-menschen-kinder-wollen-accg-201741113.html",
+        "title": "Deutscher Mittelstand: Ferraris im Hochregal",
+        "summary": "Mit achtzig Jahren führt Friedhelm Loh nach wie vor die Firma seiner Familie.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/friedhelm-loh-unternehmer-sammler-und-die-frage-der-nachfolge-accg-201712794.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Energie: Warum ein Wärmeversorger Millionen Kubikmeter Fels aushöhlt",
-        "summary": "In Finnland arbeitet ein Versorgungsunternehmen daran, günstige Energie aus dem Sommer für die kalten Monate zu speichern – in riesigen Hohlräumen in der Erde.",
-        "link": "https://www.handelsblatt.com/unternehmen/energie/energie-warum-ein-waermeversorger-millionen-kubikmeter-fels-aushoehlt/100273672.html",
+        "title": "+++ Geschäftszahlen +++: Thyssenkrupp legt operativ zu – Dividende soll gleich bleiben",
+        "summary": "Rüstungskonzern TKMS mit Zuwächsen +++ Dürr senkt Prognosen für 2026 und kappt Mittelfristziele +++ Thyssenkrupp-Werkstofftochter accelis legt zu +++ Der Newsblog.",
+        "link": "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-thyssenkrupp-legt-operativ-zu-dividende-soll-gleich-bleiben/24098412.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-        "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
-        "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+        "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+        "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+        "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Meta, Google & Co: Wenn KI-Agenten Persönlichkeitsprofile erstellen",
-        "summary": "Künstliche Intelligenz kann E-Mails auswerten und Formulare ausfüllen.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/meta-google-co-kollidieren-ki-agenten-mit-dem-datenschutz-201728228.html",
+        "title": "Produktivitätslücke: Europas Städte sind zu klein",
+        "summary": "Die Europäer schaffen weniger pro Stunde als die Amerikaner.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/warum-europas-kleine-staedte-den-usa-beim-wohlstand-hinterherhinken-201721262.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Ministerpräsidenten-Wahl: Wahlgänge, Überläufer, Neuwahlen: Alle Szenarien zur Entscheidung in Sachsen-Anhalt",
-        "summary": "Wie stehen die Chancen, dass Ulrich Siegmund am Dienstag als erster AfD-Ministerpräsident verhindert wird?",
-        "link": "https://www.handelsblatt.com/politik/deutschland/ministerpraesidenten-wahl-alle-szenarien-zur-entscheidung-in-sachsen-anhalt/100275721.html",
+        "title": "Märkte Insight: Der Bitcoin-Absturz ist unlogisch, richtet aber trotzdem Schaden an",
+        "summary": "Die wichtigste Kryptowährung liegt auf Monatssicht mehr als 30 Prozent im Minus.",
+        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/maerkte-insight-bitcoin-absturz-ist-unlogisch-richtet-aber-trotzdem-schaden-an/100275556.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Warning ticket prices will rise if more budget airlines collapse",
-        "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-        "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+        "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+        "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
+        "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Betriebsrat alarmiert: Audi will weitere 12.500 Stellen streichen",
-        "summary": "Die Marke mit den vier Ringen beschließt ihre neue US-Fabrik und verhandelt über weitere Einsparungen.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/audi-will-weitere-12-500-stellen-streichen-lichtblick-fuer-neckarsulm-201752541.html",
+        "title": "Toyotas Einstieg bei Hyiron: Nichts ist unmöglich",
+        "summary": "Der Einstieg von Toyota bei dem deutschen Start-up HyIron ist die Neuauflage einer allzu bekannten Geschichte: Wenn aus einer guten Idee das große Geschäft werden könnte, greifen ausländische Konzerne zu.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/toyota-steigt-bei-deutschem-start-up-hyiron-ein-nichts-ist-unmoeglich-201755988.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Dax aktuell: Dax dreht leicht ins Minus – und entfernt sich von 26.000-Punkte-Marke",
-        "summary": "Bisher ist der Börsenmonat Dezember für Anleger am deutschen Aktienmarkt erfolgreich.",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-dreht-leicht-ins-minus-und-entfernt-sich-von-26.000-punkte-marke/100275554.html",
+        "title": "Immobilien: Die Babyboomer verkaufen ihre Immobilien – was das für die Preise heißt",
+        "summary": "Die Häuser der geburtenstarken Jahrgänge könnten bald auf den Markt kommen.",
+        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-wie-die-haeuser-der-babyboomer-bald-den-immobilienmarkt-veraendern/100260073.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "New 23-hour-a-day Wall Street trading kicks off",
-        "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-        "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+        "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+        "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+        "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -183,25 +183,25 @@
     "error": null,
     "data": [
       {
-        "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
-        "summary": "Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old.",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
-        "source": "ScienceDaily – Archäologie",
+        "title": "Popular sleep supplement linked to a 90% higher risk of heart failure",
+        "summary": "Long-term melatonin use has been linked to a substantially higher risk of heart failure, hospitalization, and death in a large preliminary study of adults with chronic insomnia.",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+        "source": "ScienceDaily – Gesundheit",
         "publisher": "ScienceDaily",
-        "category": "Archäologie"
+        "category": "Medizin"
       },
       {
-        "title": "Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
-        "summary": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11515-2 Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
-        "link": "https://www.nature.com/articles/s41586-026-11515-2",
-        "source": "Nature News",
-        "publisher": "Nature",
-        "category": "Forschung"
+        "title": "Sri Lankathilake Rajamaha Viharaya in Daulagala, Sri Lanka",
+        "summary": "Sri Lankathilake Rajamaha Viharaya is a beautiful example of religious syncretism at its best.",
+        "link": "https://www.atlasobscura.com/places/sri-lankathilake-rajamaha-viharaya",
+        "source": "Atlas Obscura",
+        "publisher": "Atlas Obscura",
+        "category": "Entdeckung"
       },
       {
-        "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-        "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "link": "https://science.nasa.gov/image-article/apod-2026-december-5-messengers-first-day/",
+        "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+        "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets out…",
+        "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
         "source": "NASA Breaking News",
         "publisher": "NASA",
         "category": "Raumfahrt"

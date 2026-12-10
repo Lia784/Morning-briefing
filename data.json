@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T18:44:10+00:00",
-  "date_label": "Wednesday, 09. December 2026",
+  "generated_at": "2026-12-10T20:39:23+00:00",
+  "date_label": "Thursday, 10. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -8,32 +8,32 @@
       {
         "name": "DAX",
         "symbol": "^GDAXI",
-        "price": 25975.2598,
-        "change_pct": 0.84
+        "price": 25605.0508,
+        "change_pct": -1.43
       },
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7245.9102,
-        "change_pct": -0.15
+        "price": 7070.4302,
+        "change_pct": -2.59
       },
       {
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24011.3945,
-        "change_pct": -0.06
+        "price": 23431.1875,
+        "change_pct": -2.63
       },
       {
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6210.2998,
-        "change_pct": 0.59
+        "price": 6120.96,
+        "change_pct": -1.44
       },
       {
         "name": "Nikkei 225",
         "symbol": "^N225",
-        "price": 60012.3281,
-        "change_pct": 0.65
+        "price": 59354.9883,
+        "change_pct": -1.1
       }
     ]
   },
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 46700,
-        "usd": 50756,
-        "change_24h_pct": 6.68
+        "eur": 44112,
+        "usd": 47475,
+        "change_24h_pct": -3.34
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1386.34,
-        "usd": 1506.75,
-        "change_24h_pct": 4.85
+        "eur": 1367.11,
+        "usd": 1471.34,
+        "change_24h_pct": 0.2
       }
     ]
   },
@@ -64,38 +64,38 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.0871,
-        "change_pct": -0.01
+        "price": 1.0765,
+        "change_pct": -0.93
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8338,
-        "change_pct": -0.3
+        "price": 0.8335,
+        "change_pct": -0.15
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9294,
-        "change_pct": 0.3
+        "price": 0.9316,
+        "change_pct": 0.2
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 161.307,
+        "price": 161.711,
         "change_pct": 0.61
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 175.305,
-        "change_pct": 0.58
+        "price": 174.048,
+        "change_pct": -0.34
       },
       {
         "name": "US 10Y Rendite",
         "symbol": "^TNX",
-        "price": 4.979,
-        "change_pct": -0.5,
+        "price": 4.929,
+        "change_pct": -0.16,
         "unit": "%"
       }
     ]
@@ -105,73 +105,73 @@
     "error": null,
     "data": [
       {
-        "title": "Fachkräftemangel: „Warum muss ein Lkw-Fahrer Deutsch auf B1-Niveau sprechen?“",
-        "summary": "Es kommen schon heute weniger Zuwanderer nach Deutschland.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/fachkraeftemangel-warum-muss-ein-lkw-fahrer-deutsch-auf-b1-niveau-sprechen-accg-201733597.html",
+        "title": "Deutscher Mittelstand: Ferraris im Hochregal",
+        "summary": "Mit achtzig Jahren führt Friedhelm Loh nach wie vor die Firma seiner Familie.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/friedhelm-loh-mit-80-ferraris-rittal-und-die-sorge-um-deutschlands-mindset-accg-201712794.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Gesundheit: Bundestag stimmt für Widerspruchslösung bei Organspenden",
-        "summary": "Wer einer Organspende nicht widerspricht, gilt ab 2030 automatisch als Spender.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/gesundheit-bundestag-stimmt-fuer-widerspruchsloesung-bei-organspenden/100275585.html",
+        "title": "Israel: Netanjahu ist abgewählt, aber nicht erledigt – Israels Parlament wählt Eisenkot zum Regierungschef",
+        "summary": "Netanjahu verliert die Vertrauensabstimmung und damit das Amt des Premierministers an Eisenkot.",
+        "link": "https://www.handelsblatt.com/politik/international/israel-abgewaehlt-aber-nicht-erledigt-netanjahus-plan-fuer-2027/100276742.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-        "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-        "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+        "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "summary": "Huang's remarks to US lawmakers comes just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+        "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Europas Bemannte Raumfahrt: Für zehn Milliarden Euro ins All",
-        "summary": "In Rom entscheiden die Europäer über den Startschuss für eine eigene astronautische Raumfahrt.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/esa-plant-eigene-bemannte-raumfahrt-gesamtkosten-von-zehn-milliarden-euro-201758842.html",
+        "title": "Chinas WTO-Beitritt: Ein riesiger strategischer Fehler und moralisch dennoch richtig",
+        "summary": "Vor 25 Jahren trat China der WTO bei.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/chinas-wto-beitritt-vor-25-jahren-ein-riesiger-strategischer-fehler-und-moralisch-dennoch-richtig-201759216.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Ströer: Finanzinvestoren bieten 2,5 Milliarden Euro für Außenwerber – Ströer-Aktie legt zu",
-        "summary": "Wichtiges Geschäftsfeld von Ströer ist die Außenwerbung mit Plakaten und digitalen Großdisplays.",
-        "link": "https://www.handelsblatt.com/unternehmen/dienstleister/stroeer-finanzinvestoren-bieten-25-milliarden-euro-fuer-aussenwerber/100276396.html",
+        "title": "EU: Von der Leyen will 2029 als EU-Kommissionschefin aufhören",
+        "summary": "Seit 2019 steht Ursula von der Leyen als erste Frau an der Spitze der EU‑Kommission.",
+        "link": "https://www.handelsblatt.com/politik/international/eu-von-der-leyen-will-2029-als-eu-kommissionschefin-aufhoeren/100276902.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
-        "summary": "Other personal information including names and dates of birth have been compromised in the incident.",
-        "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+        "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+        "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+        "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Kanzlei vor der Auflösung: Skadden holt bis zu 30 Anwälte von Weil, Gotshal & Manges",
-        "summary": "Die Kanzlei Skadden profitiert von der Auflösung ihrer Konkurrentin.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/skadden-uebernimmt-bis-zu-30-anwaelte-von-weil-gotshal-manges-in-deutschland-201761055.html",
+        "title": "Nvidia legt Quartalsbericht vor: Harmlos oder Warnsignal?",
+        "summary": "Das Verschieben von Quartalsbilanzen sorgt immer für Unsicherheit unter Investoren.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/nvidia-legt-quartalsbericht-in-letzter-sekunde-vor-wie-das-bei-investoren-in-der-vergangenheit-ankam-201758970.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Märkte Insight: Die flaue Performance von SpaceX und Anthropic muss kein schlechtes Zeichen sein",
-        "summary": "Die Aktienkurse der beiden US-Tech-Konzerne entwickeln sich bislang nur verhalten.",
-        "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/maerkte-insight-die-performance-von-spacex-und-anthropic-ist-kein-grund-zur-sorge/100276046.html",
+        "title": "Parteien: Nach CDU-Austritt – TV-Star Claudia Obert wechselt zur FDP",
+        "summary": "Die Hamburger Modeunternehmerin hat die CDU im September aus Enttäuschung über Friedrich Merz verlassen.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/parteien-nach-cdu-austritt-tv-star-claudia-obert-wechselt-zur-fdp/100276821.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-        "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-        "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+        "title": "Royal Mail six-day delivery duty may need to change, regulator says",
+        "summary": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation.",
+        "link": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -183,28 +183,28 @@
     "error": null,
     "data": [
       {
-        "title": "People with dementia who carry extra weight may live longer",
-        "summary": "People who are overweight or obese when diagnosed with dementia may live longer than those of normal weight, with researchers finding up to a 27% lower risk of death.",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261202080925.htm",
-        "source": "ScienceDaily – Neurowissenschaft",
+        "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+        "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators.",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+        "source": "ScienceDaily – Archäologie",
         "publisher": "ScienceDaily",
-        "category": "Neurowissenschaft"
+        "category": "Archäologie"
       },
       {
-        "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
-        "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
-        "source": "NASA Breaking News",
-        "publisher": "NASA",
-        "category": "Raumfahrt"
-      },
-      {
-        "title": "Giant Novelty Adirondack Chairs in Bar Harbor, Maine",
-        "summary": "Just outside of Acadia National Park, on the grounds of a cute family and pet friendly hotel, sit two giant Adirondack chairs that are perfect for a quick stop and photo op.",
-        "link": "https://www.atlasobscura.com/places/giant-novelty-adirondack-chairs-of-bar-harbor",
+        "title": "Tay Son Heaven and Earth Esplanade in Binh Phu, Vietnam",
+        "summary": "Rising atop the sacred summit of An Son Mountain in Tay Son district, the Tay Son Heaven and Earth Esplanade (Đàn Tế Trời Đất) stands as a monumental stone reconstruction of the ancient imperial altar where the Tay Son…",
+        "link": "https://www.atlasobscura.com/places/tay-son-heaven-and-earth-esplanade",
         "source": "Atlas Obscura",
         "publisher": "Atlas Obscura",
         "category": "Entdeckung"
+      },
+      {
+        "title": "How to spot a sham scientific society — and protect your reputation",
+        "summary": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03758-w As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials shar…",
+        "link": "https://www.nature.com/articles/d41586-026-03758-w",
+        "source": "Nature News",
+        "publisher": "Nature",
+        "category": "Forschung"
       }
     ]
   }

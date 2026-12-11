@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T20:39:23+00:00",
-  "date_label": "Thursday, 10. December 2026",
+  "generated_at": "2026-12-11T21:45:29+00:00",
+  "date_label": "Friday, 11. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -8,32 +8,32 @@
       {
         "name": "DAX",
         "symbol": "^GDAXI",
-        "price": 25605.0508,
-        "change_pct": -1.43
+        "price": 25315.5996,
+        "change_pct": -1.13
       },
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7070.4302,
-        "change_pct": -2.59
+        "price": 7066.1699,
+        "change_pct": 0.28
       },
       {
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 23431.1875,
-        "change_pct": -2.63
+        "price": 23587.9609,
+        "change_pct": 1.09
       },
       {
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6120.96,
-        "change_pct": -1.44
+        "price": 6075.4302,
+        "change_pct": -0.74
       },
       {
         "name": "Nikkei 225",
         "symbol": "^N225",
-        "price": 59354.9883,
-        "change_pct": -1.1
+        "price": 59814.0391,
+        "change_pct": 0.77
       }
     ]
   },
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 44112,
-        "usd": 47475,
-        "change_24h_pct": -3.34
+        "eur": 43243,
+        "usd": 46638,
+        "change_24h_pct": -1.63
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1367.11,
-        "usd": 1471.34,
-        "change_24h_pct": 0.2
+        "eur": 1336.44,
+        "usd": 1441.34,
+        "change_24h_pct": -1.35
       }
     ]
   },
@@ -64,38 +64,38 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.0765,
-        "change_pct": -0.93
+        "price": 1.0787,
+        "change_pct": -0.96
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8335,
-        "change_pct": -0.15
+        "price": 0.8348,
+        "change_pct": 0.04
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9316,
-        "change_pct": 0.2
+        "price": 0.9303,
+        "change_pct": 0.1
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 161.711,
-        "change_pct": 0.61
+        "price": 161.372,
+        "change_pct": 0.17
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 174.048,
-        "change_pct": -0.34
+        "price": 174.008,
+        "change_pct": -0.82
       },
       {
         "name": "US 10Y Rendite",
         "symbol": "^TNX",
-        "price": 4.929,
-        "change_pct": -0.16,
+        "price": 4.883,
+        "change_pct": -0.93,
         "unit": "%"
       }
     ]
@@ -105,73 +105,73 @@
     "error": null,
     "data": [
       {
-        "title": "Deutscher Mittelstand: Ferraris im Hochregal",
-        "summary": "Mit achtzig Jahren führt Friedhelm Loh nach wie vor die Firma seiner Familie.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/friedhelm-loh-mit-80-ferraris-rittal-und-die-sorge-um-deutschlands-mindset-accg-201712794.html",
+        "title": "Arbeitsplätze verschwinden: Was bleibt übrig von der deutschen Autoindustrie?",
+        "summary": "Deutschland muss lernen, besser mit der Jahrhundertkrise seiner größten Industriebranche umzugehen.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/was-bleibt-uebrig-von-der-deutschen-autoindustrie-201755400.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Israel: Netanjahu ist abgewählt, aber nicht erledigt – Israels Parlament wählt Eisenkot zum Regierungschef",
-        "summary": "Netanjahu verliert die Vertrauensabstimmung und damit das Amt des Premierministers an Eisenkot.",
-        "link": "https://www.handelsblatt.com/politik/international/israel-abgewaehlt-aber-nicht-erledigt-netanjahus-plan-fuer-2027/100276742.html",
+        "title": "Ukraine-Krieg: Putin und Selenskyj stimmen offenbar begrenzten Waffenruhen zu",
+        "summary": "Rund um den Jahreswechsel sollen im Ukraine-Krieg die Waffen still stehen.",
+        "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-und-selenskyj-stimmen-offenbar-begrenzten-waffenruhen-zu/100277194.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-        "summary": "Huang's remarks to US lawmakers comes just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-        "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+        "title": "Ryanair reports data breach, affecting half a million passengers",
+        "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+        "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Chinas WTO-Beitritt: Ein riesiger strategischer Fehler und moralisch dennoch richtig",
-        "summary": "Vor 25 Jahren trat China der WTO bei.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/chinas-wto-beitritt-vor-25-jahren-ein-riesiger-strategischer-fehler-und-moralisch-dennoch-richtig-201759216.html",
+        "title": "Isar Aerospace: Rocket Man",
+        "summary": "Daniel Metzler hat mit seinem Unternehmen Isar Aerospace die erste privat gebaute Rakete aus Europa in den Orbit befördert.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/isar-aerospace-daniel-metzler-plant-europas-antwort-auf-spacex-201732068.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "EU: Von der Leyen will 2029 als EU-Kommissionschefin aufhören",
-        "summary": "Seit 2019 steht Ursula von der Leyen als erste Frau an der Spitze der EU‑Kommission.",
-        "link": "https://www.handelsblatt.com/politik/international/eu-von-der-leyen-will-2029-als-eu-kommissionschefin-aufhoeren/100276902.html",
+        "title": "AfD: Siegmund erwägt Cybertruck von Tesla als Dienstwagen",
+        "summary": "Die Landesregierung von Sachsen-Anhalt will Ausnahmeregelungen für den in Deutschland nicht regulär zugelassenen Elektro-Pick-up prüfen.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/afd-siegmund-erwaegt-cybertruck-von-tesla-als-dienstwagen/100277190.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-        "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
-        "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+        "title": "UK economy stalls in October but overall growth robust",
+        "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+        "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Nvidia legt Quartalsbericht vor: Harmlos oder Warnsignal?",
-        "summary": "Das Verschieben von Quartalsbilanzen sorgt immer für Unsicherheit unter Investoren.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/nvidia-legt-quartalsbericht-in-letzter-sekunde-vor-wie-das-bei-investoren-in-der-vergangenheit-ankam-201758970.html",
+        "title": "Sachsen-Anhalt: „Es ist richtig, ein Zeichen zu setzen“",
+        "summary": "Der Finanzminister von Sachsen-Anhalt erlässt als erste Amtshandlung eine Haushaltssperre.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/afd-regiert-sachsen-anhalt-neuer-finanzminister-peter-kurth-verhaengt-haushaltssperre-und-nennt-ausnahmen-201766244.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Parteien: Nach CDU-Austritt – TV-Star Claudia Obert wechselt zur FDP",
-        "summary": "Die Hamburger Modeunternehmerin hat die CDU im September aus Enttäuschung über Friedrich Merz verlassen.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/parteien-nach-cdu-austritt-tv-star-claudia-obert-wechselt-zur-fdp/100276821.html",
+        "title": "Sportartikel: Puma muss Forderungen abschreiben – Probleme bei Lizenzpartner",
+        "summary": "Der Sportartikelhersteller wird das aktuelle Geschäftsjahr wahrscheinlich schlechter abschließen als bislang gedacht.",
+        "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/sportartikel-sportartikelhersteller-puma-muss-forderungen-abschreiben/100277204.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Royal Mail six-day delivery duty may need to change, regulator says",
-        "summary": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation.",
-        "link": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
+        "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+        "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+        "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -180,28 +180,28 @@
   },
   "niche_news": {
     "status": "ok",
-    "error": null,
+    "error": "Quellen nicht erreichbar: NASA Breaking News",
     "data": [
       {
-        "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-        "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators.",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-        "source": "ScienceDaily – Archäologie",
-        "publisher": "ScienceDaily",
-        "category": "Archäologie"
+        "title": "How lab-made lightning is making clean fertiliser",
+        "summary": "How plasma technology could transform the way we produce food",
+        "link": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels?ocid=global_future_rss",
+        "source": "BBC Future",
+        "publisher": "BBC",
+        "category": "Zukunft"
       },
       {
-        "title": "Tay Son Heaven and Earth Esplanade in Binh Phu, Vietnam",
-        "summary": "Rising atop the sacred summit of An Son Mountain in Tay Son district, the Tay Son Heaven and Earth Esplanade (Đàn Tế Trời Đất) stands as a monumental stone reconstruction of the ancient imperial altar where the Tay Son…",
-        "link": "https://www.atlasobscura.com/places/tay-son-heaven-and-earth-esplanade",
-        "source": "Atlas Obscura",
-        "publisher": "Atlas Obscura",
-        "category": "Entdeckung"
+        "title": "Four not-quite-breakthroughs that will shape 2027",
+        "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies.",
+        "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+        "source": "MIT Technology Review",
+        "publisher": "MIT",
+        "category": "Technologie"
       },
       {
-        "title": "How to spot a sham scientific society — and protect your reputation",
-        "summary": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03758-w As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials shar…",
-        "link": "https://www.nature.com/articles/d41586-026-03758-w",
+        "title": "The last famous astronaut",
+        "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03530-0 Reality check.",
+        "link": "https://www.nature.com/articles/d41586-026-03530-0",
         "source": "Nature News",
         "publisher": "Nature",
         "category": "Forschung"

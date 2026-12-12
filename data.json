@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T21:45:29+00:00",
-  "date_label": "Friday, 11. December 2026",
+  "generated_at": "2026-12-12T20:28:50+00:00",
+  "date_label": "Saturday, 12. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -32,8 +32,8 @@
       {
         "name": "Nikkei 225",
         "symbol": "^N225",
-        "price": 59814.0391,
-        "change_pct": 0.77
+        "price": 57564.6094,
+        "change_pct": -3.76
       }
     ]
   },
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 43243,
-        "usd": 46638,
-        "change_24h_pct": -1.63
+        "eur": 44341,
+        "usd": 47809,
+        "change_24h_pct": 2.89
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1336.44,
-        "usd": 1441.34,
-        "change_24h_pct": -1.35
+        "eur": 1357.28,
+        "usd": 1463.42,
+        "change_24h_pct": 1.93
       }
     ]
   },
@@ -64,32 +64,32 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.0787,
-        "change_pct": -0.96
+        "price": 1.0762,
+        "change_pct": -1.19
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8348,
-        "change_pct": 0.04
+        "price": 0.8337,
+        "change_pct": -0.1
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9303,
-        "change_pct": 0.1
+        "price": 0.9309,
+        "change_pct": 0.17
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 161.372,
-        "change_pct": 0.17
+        "price": 161.56,
+        "change_pct": 0.29
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 174.008,
-        "change_pct": -0.82
+        "price": 173.865,
+        "change_pct": -0.9
       },
       {
         "name": "US 10Y Rendite",
@@ -105,41 +105,65 @@
     "error": null,
     "data": [
       {
-        "title": "Arbeitsplätze verschwinden: Was bleibt übrig von der deutschen Autoindustrie?",
-        "summary": "Deutschland muss lernen, besser mit der Jahrhundertkrise seiner größten Industriebranche umzugehen.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/was-bleibt-uebrig-von-der-deutschen-autoindustrie-201755400.html",
+        "title": "Die Macht der Superreichen: Was Luther Techmilliardären sagen würde",
+        "summary": "Mit Warren Buffett ist der prominenteste Fürsprecher des Schenkens gestorben.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/was-martin-luther-tech-milliardaeren-ueber-reichtum-und-macht-sagen-wuerde-201753892.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Ukraine-Krieg: Putin und Selenskyj stimmen offenbar begrenzten Waffenruhen zu",
-        "summary": "Rund um den Jahreswechsel sollen im Ukraine-Krieg die Waffen still stehen.",
-        "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-und-selenskyj-stimmen-offenbar-begrenzten-waffenruhen-zu/100277194.html",
+        "title": "+++ Bundespolitik +++: Nach Wahl Siegmunds: Tausende demonstrieren deutschlandweit gegen die AfD",
+        "summary": "Baerbock spricht von finanzieller Unterstützung der AfD durch Russland +++ Lars Klingbeil kandidiert nicht erneut als SPD-Chef +++ Wohngelderhöhung zum Januar fällt aus +++ Der Newsblog.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-tausende-demonstrieren-deutschlandweit-gegen-die-afd/100137034.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Ryanair reports data breach, affecting half a million passengers",
-        "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
         "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Isar Aerospace: Rocket Man",
-        "summary": "Daniel Metzler hat mit seinem Unternehmen Isar Aerospace die erste privat gebaute Rakete aus Europa in den Orbit befördert.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/isar-aerospace-daniel-metzler-plant-europas-antwort-auf-spacex-201732068.html",
+        "title": "Deutsche Industrie: Behält Bosch das Hausgeräte-Werk Bretten nun doch selbst?",
+        "summary": "Die Arbeitnehmer haben die Nase voll, ein erster 24-Stunden-Protest soll nur der Auftakt sein.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/behaelt-bosch-das-werk-bretten-nun-doch-selbst-die-arbeiter-haben-die-nase-jedenfalls-voll-201769963.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "AfD: Siegmund erwägt Cybertruck von Tesla als Dienstwagen",
-        "summary": "Die Landesregierung von Sachsen-Anhalt will Ausnahmeregelungen für den in Deutschland nicht regulär zugelassenen Elektro-Pick-up prüfen.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/afd-siegmund-erwaegt-cybertruck-von-tesla-als-dienstwagen/100277190.html",
+        "title": "Traditionsmarke: Warum Rose Bikes wächst, während der Fahrradmarkt schrumpft",
+        "summary": "Rose Bikes ist der einzige deutsche Fahrradhersteller, der Jahr für Jahr wächst.",
+        "link": "https://www.handelsblatt.com/unternehmen/industrie/rose-bikes-warum-das-traditionsunternehmen-waechst-und-der-fahrradmarkt-gleichzeitig-schrumpft/100277130.html",
+        "source": "Handelsblatt",
+        "publisher": "Handelsblatt",
+        "category": ""
+      },
+      {
+        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+        "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publisher": "BBC",
+        "category": ""
+      },
+      {
+        "title": "Markus Braun: Schlussakt für Mister Wirecard",
+        "summary": "Einst war Markus Braun der charismatische Chef eines Dax-Konzerns.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/markus-braun-schlussakt-fuer-mister-wirecard-201759977.html",
+        "source": "FAZ Wirtschaft",
+        "publisher": "FAZ",
+        "category": ""
+      },
+      {
+        "title": "Explosion: Serbien: 1600 Verletzte und 11 Tote bei Explosion in Munitionsfabrik",
+        "summary": "Die Detonationen waren bis nach Belgrad zu hören, in der Nähe des Betriebs stürzten Häuser ein.",
+        "link": "https://www.handelsblatt.com/politik/international/explosion-serbien-1600-verletzte-und-11-tote-bei-explosion-in-munitionsfabrik/100277264.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
@@ -151,60 +175,36 @@
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
-      },
-      {
-        "title": "Sachsen-Anhalt: „Es ist richtig, ein Zeichen zu setzen“",
-        "summary": "Der Finanzminister von Sachsen-Anhalt erlässt als erste Amtshandlung eine Haushaltssperre.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/afd-regiert-sachsen-anhalt-neuer-finanzminister-peter-kurth-verhaengt-haushaltssperre-und-nennt-ausnahmen-201766244.html",
-        "source": "FAZ Wirtschaft",
-        "publisher": "FAZ",
-        "category": ""
-      },
-      {
-        "title": "Sportartikel: Puma muss Forderungen abschreiben – Probleme bei Lizenzpartner",
-        "summary": "Der Sportartikelhersteller wird das aktuelle Geschäftsjahr wahrscheinlich schlechter abschließen als bislang gedacht.",
-        "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/sportartikel-sportartikelhersteller-puma-muss-forderungen-abschreiben/100277204.html",
-        "source": "Handelsblatt",
-        "publisher": "Handelsblatt",
-        "category": ""
-      },
-      {
-        "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-        "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-        "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "publisher": "BBC",
-        "category": ""
       }
     ]
   },
   "niche_news": {
     "status": "ok",
-    "error": "Quellen nicht erreichbar: NASA Breaking News",
+    "error": null,
     "data": [
       {
-        "title": "How lab-made lightning is making clean fertiliser",
-        "summary": "How plasma technology could transform the way we produce food",
-        "link": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels?ocid=global_future_rss",
-        "source": "BBC Future",
-        "publisher": "BBC",
-        "category": "Zukunft"
+        "title": "Light Circus Nevada Neon Museum in Reno, Nevada",
+        "summary": "Reno has a wonderful new museum showcasing the neon sign collection of Will Durham.",
+        "link": "https://www.atlasobscura.com/places/light-circus-nevada-neon-museum",
+        "source": "Atlas Obscura",
+        "publisher": "Atlas Obscura",
+        "category": "Entdeckung"
       },
       {
-        "title": "Four not-quite-breakthroughs that will shape 2027",
-        "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies.",
-        "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+        "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+        "summary": "Artificial intelligence is rapidly infiltrating medicine.",
+        "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
         "source": "MIT Technology Review",
         "publisher": "MIT",
         "category": "Technologie"
       },
       {
-        "title": "The last famous astronaut",
-        "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03530-0 Reality check.",
-        "link": "https://www.nature.com/articles/d41586-026-03530-0",
-        "source": "Nature News",
-        "publisher": "Nature",
-        "category": "Forschung"
+        "title": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
+        "summary": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five.",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
+        "source": "ScienceDaily – Neurowissenschaft",
+        "publisher": "ScienceDaily",
+        "category": "Neurowissenschaft"
       }
     ]
   }

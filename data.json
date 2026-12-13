@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T20:28:50+00:00",
-  "date_label": "Saturday, 12. December 2026",
+  "generated_at": "2026-12-13T19:46:02+00:00",
+  "date_label": "Sunday, 13. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 44341,
-        "usd": 47809,
-        "change_24h_pct": 2.89
+        "eur": 44443,
+        "usd": 47944,
+        "change_24h_pct": 0.35
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1357.28,
-        "usd": 1463.42,
-        "change_24h_pct": 1.93
+        "eur": 1369.89,
+        "usd": 1477.79,
+        "change_24h_pct": 1.0
       }
     ]
   },
@@ -88,8 +88,8 @@
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 173.865,
-        "change_pct": -0.9
+        "price": 173.941,
+        "change_pct": 0.04
       },
       {
         "name": "US 10Y Rendite",
@@ -105,49 +105,25 @@
     "error": null,
     "data": [
       {
-        "title": "Die Macht der Superreichen: Was Luther Techmilliardären sagen würde",
-        "summary": "Mit Warren Buffett ist der prominenteste Fürsprecher des Schenkens gestorben.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/was-martin-luther-tech-milliardaeren-ueber-reichtum-und-macht-sagen-wuerde-201753892.html",
+        "title": "Unruhige Zeiten: Plötzlich sind Immobilien ein Risiko",
+        "summary": "Seit der Finanzkrise gab es nicht mehr so große Schwierigkeiten für Immobilienfonds.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/immobilienfonds-in-der-krise-ploetzlich-sind-immobilien-ein-risiko-201766506.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "+++ Bundespolitik +++: Nach Wahl Siegmunds: Tausende demonstrieren deutschlandweit gegen die AfD",
-        "summary": "Baerbock spricht von finanzieller Unterstützung der AfD durch Russland +++ Lars Klingbeil kandidiert nicht erneut als SPD-Chef +++ Wohngelderhöhung zum Januar fällt aus +++ Der Newsblog.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-tausende-demonstrieren-deutschlandweit-gegen-die-afd/100137034.html",
+        "title": "Israel: Kann dieser Mann Israels Ruf in der Welt retten?",
+        "summary": "Netanjahus Regierung hat Israels Partner verprellt, allen voran die USA.",
+        "link": "https://www.handelsblatt.com/politik/international/israel-kann-dieser-mann-israels-ruf-in-der-welt-retten/100277053.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-        "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-        "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "publisher": "BBC",
-        "category": ""
-      },
-      {
-        "title": "Deutsche Industrie: Behält Bosch das Hausgeräte-Werk Bretten nun doch selbst?",
-        "summary": "Die Arbeitnehmer haben die Nase voll, ein erster 24-Stunden-Protest soll nur der Auftakt sein.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/behaelt-bosch-das-werk-bretten-nun-doch-selbst-die-arbeiter-haben-die-nase-jedenfalls-voll-201769963.html",
-        "source": "FAZ Wirtschaft",
-        "publisher": "FAZ",
-        "category": ""
-      },
-      {
-        "title": "Traditionsmarke: Warum Rose Bikes wächst, während der Fahrradmarkt schrumpft",
-        "summary": "Rose Bikes ist der einzige deutsche Fahrradhersteller, der Jahr für Jahr wächst.",
-        "link": "https://www.handelsblatt.com/unternehmen/industrie/rose-bikes-warum-das-traditionsunternehmen-waechst-und-der-fahrradmarkt-gleichzeitig-schrumpft/100277130.html",
-        "source": "Handelsblatt",
-        "publisher": "Handelsblatt",
-        "category": ""
-      },
-      {
-        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-        "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-        "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+        "summary": "The Malaysia Airlines plane disappeared in 2014.",
+        "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -161,17 +137,41 @@
         "category": ""
       },
       {
-        "title": "Explosion: Serbien: 1600 Verletzte und 11 Tote bei Explosion in Munitionsfabrik",
-        "summary": "Die Detonationen waren bis nach Belgrad zu hören, in der Nähe des Betriebs stürzten Häuser ein.",
-        "link": "https://www.handelsblatt.com/politik/international/explosion-serbien-1600-verletzte-und-11-tote-bei-explosion-in-munitionsfabrik/100277264.html",
+        "title": "+++ USA unter Trump +++: G20-Gipfel in Florida beginnt",
+        "summary": "Vance ruft vor G20-Gipfel „Ende des Globalismus“ aus +++ Fed-Gouverneur: Habe Trumps E-Mail gelesen und gelöscht +++ Shutdown abgewendet +++ Der Newsblog.",
+        "link": "https://www.handelsblatt.com/politik/international/usa-g20-gipfel-in-florida-beginnt/29669594.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "UK economy stalls in October but overall growth robust",
-        "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
-        "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+        "title": "Palace warning over Andrew bankers' North Korea links",
+        "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+        "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publisher": "BBC",
+        "category": ""
+      },
+      {
+        "title": "Sozialstaatsreform: Die Mütterrente lässt Frauen weniger arbeiten",
+        "summary": "Die Mütterrente ist nicht nur teuer, sie hält auch Menschen von der Arbeit ab.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/muetterrente-warum-frauen-deshalb-weniger-arbeiten-201759541.html",
+        "source": "FAZ Wirtschaft",
+        "publisher": "FAZ",
+        "category": ""
+      },
+      {
+        "title": "+++ Ukraine-Krieg +++: EU-Außenminister wollen neue Russland-Sanktionen beschließen",
+        "summary": "Interkontinentalrakete Sarmat laut Putin in Dienst gestellt +++ Putin nimmt per Liveschalte an G20-Gipfel teil, Selenskyj nicht eingeladen +++ Der Newsblog.",
+        "link": "https://www.handelsblatt.com/politik/international/ukraine-eu-aussenminister-wollen-neue-russland-sanktionen-beschliessen/27982126.html",
+        "source": "Handelsblatt",
+        "publisher": "Handelsblatt",
+        "category": ""
+      },
+      {
+        "title": "How to keep your parcels safe from thieves ahead of Christmas",
+        "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+        "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -183,28 +183,28 @@
     "error": null,
     "data": [
       {
-        "title": "Light Circus Nevada Neon Museum in Reno, Nevada",
-        "summary": "Reno has a wonderful new museum showcasing the neon sign collection of Will Durham.",
-        "link": "https://www.atlasobscura.com/places/light-circus-nevada-neon-museum",
-        "source": "Atlas Obscura",
-        "publisher": "Atlas Obscura",
-        "category": "Entdeckung"
+        "title": "The Search for a Top Dark Matter Candidate Was Losing Hope. Then Came a Potential Signal. Will It Be Enough to Energize the Struggling Field?",
+        "summary": "Physicists were growing weary with WIMPs, one proposed contender for the particles that make up dark matter.",
+        "link": "https://www.smithsonianmag.com/science-nature/the-search-for-a-top-dark-matter-candidate-was-losing-hope-then-came-a-potential-signal-will-it-be-enough-to-energize-the-struggling-field-180989923/",
+        "source": "Smithsonian",
+        "publisher": "Smithsonian",
+        "category": "Wissenschaft"
       },
       {
-        "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-        "summary": "Artificial intelligence is rapidly infiltrating medicine.",
-        "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-        "source": "MIT Technology Review",
-        "publisher": "MIT",
-        "category": "Technologie"
-      },
-      {
-        "title": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
-        "summary": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five.",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
-        "source": "ScienceDaily – Neurowissenschaft",
+        "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+        "summary": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away.",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+        "source": "ScienceDaily – Geowissenschaften",
         "publisher": "ScienceDaily",
-        "category": "Neurowissenschaft"
+        "category": "Erde"
+      },
+      {
+        "title": "Briefing Chat: Live from the world’s biggest AI conference",
+        "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.",
+        "link": "https://www.nature.com/articles/d41586-026-04071-2",
+        "source": "Nature News",
+        "publisher": "Nature",
+        "category": "Forschung"
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T19:46:02+00:00",
-  "date_label": "Sunday, 13. December 2026",
+  "generated_at": "2026-12-14T22:04:00+00:00",
+  "date_label": "Monday, 14. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -8,26 +8,26 @@
       {
         "name": "DAX",
         "symbol": "^GDAXI",
-        "price": 25315.5996,
-        "change_pct": -1.13
+        "price": 25358.3203,
+        "change_pct": 0.17
       },
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7066.1699,
-        "change_pct": 0.28
+        "price": 6984.5801,
+        "change_pct": -1.15
       },
       {
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 23587.9609,
-        "change_pct": 1.09
+        "price": 23308.75,
+        "change_pct": -1.18
       },
       {
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6075.4302,
-        "change_pct": -0.74
+        "price": 6075.1499,
+        "change_pct": -0.0
       },
       {
         "name": "Nikkei 225",
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 44443,
-        "usd": 47944,
-        "change_24h_pct": 0.35
+        "eur": 43188,
+        "usd": 46396,
+        "change_24h_pct": -2.69
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1369.89,
-        "usd": 1477.79,
-        "change_24h_pct": 1.0
+        "eur": 1325.4,
+        "usd": 1423.87,
+        "change_24h_pct": -3.1
       }
     ]
   },
@@ -64,38 +64,38 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.0762,
-        "change_pct": -1.19
+        "price": 1.0741,
+        "change_pct": -0.19
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8337,
-        "change_pct": -0.1
+        "price": 0.8363,
+        "change_pct": 0.31
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9309,
-        "change_pct": 0.17
+        "price": 0.9307,
+        "change_pct": -0.03
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 161.56,
-        "change_pct": 0.29
+        "price": 161.749,
+        "change_pct": 0.12
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 173.941,
-        "change_pct": 0.04
+        "price": 173.824,
+        "change_pct": -0.02
       },
       {
         "name": "US 10Y Rendite",
         "symbol": "^TNX",
-        "price": 4.883,
-        "change_pct": -0.93,
+        "price": 4.859,
+        "change_pct": -0.49,
         "unit": "%"
       }
     ]
@@ -105,73 +105,73 @@
     "error": null,
     "data": [
       {
-        "title": "Unruhige Zeiten: Plötzlich sind Immobilien ein Risiko",
-        "summary": "Seit der Finanzkrise gab es nicht mehr so große Schwierigkeiten für Immobilienfonds.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/immobilienfonds-in-der-krise-ploetzlich-sind-immobilien-ein-risiko-201766506.html",
+        "title": "Mietrechtskommission: Besserer Schutz gegen Wuchermieten",
+        "summary": "Die „Expertengruppe Mietrecht“ hat ihren Abschlussbericht vorgelegt.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/mietrechtskommission-legt-abschlussbericht-vor-schaerfere-regeln-gegen-mietwucher-201773439.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Israel: Kann dieser Mann Israels Ruf in der Welt retten?",
-        "summary": "Netanjahus Regierung hat Israels Partner verprellt, allen voran die USA.",
-        "link": "https://www.handelsblatt.com/politik/international/israel-kann-dieser-mann-israels-ruf-in-der-welt-retten/100277053.html",
+        "title": "Wall Street: Wall Street schließt mit Verlusten – Bristol Myers Squibb enttäuscht Anleger",
+        "summary": "Die Abwendung eines US-Shutdowns sorgt zunächst für Erleichterung bei den Anlegern.",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-mit-verlusten/100277649.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-        "summary": "The Malaysia Airlines plane disappeared in 2014.",
-        "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+        "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+        "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+        "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Markus Braun: Schlussakt für Mister Wirecard",
-        "summary": "Einst war Markus Braun der charismatische Chef eines Dax-Konzerns.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/markus-braun-schlussakt-fuer-mister-wirecard-201759977.html",
+        "title": "Mietrechtskommission: Die beste Mietenbremse ist Bauen",
+        "summary": "Sowohl für Mieter als auch für Vermieter soll sich die Rechtslage verbessern, so rät es eine Kommission der Justizministerin.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/mietrechtskommission-die-beste-mietenbremse-ist-bauen-201774342.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "+++ USA unter Trump +++: G20-Gipfel in Florida beginnt",
-        "summary": "Vance ruft vor G20-Gipfel „Ende des Globalismus“ aus +++ Fed-Gouverneur: Habe Trumps E-Mail gelesen und gelöscht +++ Shutdown abgewendet +++ Der Newsblog.",
-        "link": "https://www.handelsblatt.com/politik/international/usa-g20-gipfel-in-florida-beginnt/29669594.html",
+        "title": "Sachsen-Anhalt: BSW will AfD-Antrag auf Kündigung der Medienstaatsverträge zustimmen",
+        "summary": "Die AfD hat keine eigene Mehrheit im Landtag von Sachsen-Anhalt.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-bsw-will-kuendigung-der-medienstaatsvertraege-zustimmen/100277742.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Palace warning over Andrew bankers' North Korea links",
-        "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-        "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+        "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+        "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+        "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Sozialstaatsreform: Die Mütterrente lässt Frauen weniger arbeiten",
-        "summary": "Die Mütterrente ist nicht nur teuer, sie hält auch Menschen von der Arbeit ab.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/muetterrente-warum-frauen-deshalb-weniger-arbeiten-201759541.html",
+        "title": "Resilienz-Bündnis im Ruhrgebiet: „Bei Drohnenangriffen 110 anzurufen, ist nicht die Lösung“",
+        "summary": "Ruhrgebietsunternehmen starten einen „Resilienz-Dialog“, um die Bevölkerung in Krisen zu schützen.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/dicht-besiedeltes-ruhrgebiet-verwundbar-durch-angriffe-auf-infrastruktur-201711829.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "+++ Ukraine-Krieg +++: EU-Außenminister wollen neue Russland-Sanktionen beschließen",
-        "summary": "Interkontinentalrakete Sarmat laut Putin in Dienst gestellt +++ Putin nimmt per Liveschalte an G20-Gipfel teil, Selenskyj nicht eingeladen +++ Der Newsblog.",
-        "link": "https://www.handelsblatt.com/politik/international/ukraine-eu-aussenminister-wollen-neue-russland-sanktionen-beschliessen/27982126.html",
+        "title": "+++ Ukraine-Krieg +++: EU-Staaten einigen sich auf 22. Sanktionspaket gegen Russland",
+        "summary": "Neue EU-Sanktionen könnten Ex-Kanzler Schröder treffen +++ EU-Staaten haben sich politisch auf ihr 22.",
+        "link": "https://www.handelsblatt.com/politik/international/ukraine-eu-staaten-einigen-sich-auf-22.-sanktionspaket-gegen-russland/27982126.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "How to keep your parcels safe from thieves ahead of Christmas",
-        "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
-        "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+        "title": "Trade wars, real wars and the economics of the G20",
+        "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+        "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -183,28 +183,28 @@
     "error": null,
     "data": [
       {
-        "title": "The Search for a Top Dark Matter Candidate Was Losing Hope. Then Came a Potential Signal. Will It Be Enough to Energize the Struggling Field?",
-        "summary": "Physicists were growing weary with WIMPs, one proposed contender for the particles that make up dark matter.",
-        "link": "https://www.smithsonianmag.com/science-nature/the-search-for-a-top-dark-matter-candidate-was-losing-hope-then-came-a-potential-signal-will-it-be-enough-to-energize-the-struggling-field-180989923/",
-        "source": "Smithsonian",
-        "publisher": "Smithsonian",
-        "category": "Wissenschaft"
+        "title": "Historical Wind Tunnel Gallery",
+        "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels.",
+        "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+        "source": "NASA Breaking News",
+        "publisher": "NASA",
+        "category": "Raumfahrt"
       },
       {
-        "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
-        "summary": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away.",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
-        "source": "ScienceDaily – Geowissenschaften",
-        "publisher": "ScienceDaily",
-        "category": "Erde"
+        "title": "The bird that eats like a cow",
+        "summary": "Why this evolutionary oddity still stumps scientists",
+        "link": "https://www.bbc.com/future/article/20261211-the-amazonian-stinkbird-the-bizarre-bird-that-eats-like-a-cow?ocid=global_future_rss",
+        "source": "BBC Future",
+        "publisher": "BBC",
+        "category": "Zukunft"
       },
       {
-        "title": "Briefing Chat: Live from the world’s biggest AI conference",
-        "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.",
-        "link": "https://www.nature.com/articles/d41586-026-04071-2",
-        "source": "Nature News",
-        "publisher": "Nature",
-        "category": "Forschung"
+        "title": "The AI clone economy",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI.",
+        "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+        "source": "MIT Technology Review",
+        "publisher": "MIT",
+        "category": "Technologie"
       }
     ]
   }

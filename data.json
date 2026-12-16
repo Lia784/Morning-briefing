@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T22:04:00+00:00",
-  "date_label": "Monday, 14. December 2026",
+  "generated_at": "2026-12-16T00:57:14+00:00",
+  "date_label": "Wednesday, 16. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -14,14 +14,14 @@
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 6984.5801,
-        "change_pct": -1.15
+        "price": 6893.46,
+        "change_pct": -1.3
       },
       {
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 23308.75,
-        "change_pct": -1.18
+        "price": 23106.4277,
+        "change_pct": -0.87
       },
       {
         "name": "Euro Stoxx 50",
@@ -32,8 +32,8 @@
       {
         "name": "Nikkei 225",
         "symbol": "^N225",
-        "price": 57564.6094,
-        "change_pct": -3.76
+        "price": 57307.3789,
+        "change_pct": -2.35
       }
     ]
   },
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 43188,
-        "usd": 46396,
-        "change_24h_pct": -2.69
+        "eur": 41260,
+        "usd": 44399,
+        "change_24h_pct": -2.89
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1325.4,
-        "usd": 1423.87,
-        "change_24h_pct": -3.1
+        "eur": 1289.01,
+        "usd": 1387.08,
+        "change_24h_pct": -0.28
       }
     ]
   },
@@ -64,38 +64,38 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.0741,
-        "change_pct": -0.19
+        "price": 1.0763,
+        "change_pct": 0.19
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8363,
-        "change_pct": 0.31
+        "price": 0.8381,
+        "change_pct": 0.24
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9307,
-        "change_pct": -0.03
+        "price": 0.9337,
+        "change_pct": 0.29
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 161.749,
-        "change_pct": 0.12
+        "price": 161.794,
+        "change_pct": 0.02
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 173.824,
-        "change_pct": -0.02
+        "price": 174.092,
+        "change_pct": 0.18
       },
       {
         "name": "US 10Y Rendite",
         "symbol": "^TNX",
-        "price": 4.859,
-        "change_pct": -0.49,
+        "price": 4.839,
+        "change_pct": -0.41,
         "unit": "%"
       }
     ]
@@ -105,73 +105,73 @@
     "error": null,
     "data": [
       {
-        "title": "Mietrechtskommission: Besserer Schutz gegen Wuchermieten",
-        "summary": "Die „Expertengruppe Mietrecht“ hat ihren Abschlussbericht vorgelegt.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/mietrechtskommission-legt-abschlussbericht-vor-schaerfere-regeln-gegen-mietwucher-201773439.html",
+        "title": "Autohandel in den USA: Ein letzter Senator kämpft für Mercedes",
+        "summary": "Der US-Kongress will chinesische Autos verbannen.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/rand-paul-blockiert-us-gesetz-gegen-chinesische-autos-zum-schutz-von-mercedes-benz-201778282.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Wall Street: Wall Street schließt mit Verlusten – Bristol Myers Squibb enttäuscht Anleger",
-        "summary": "Die Abwendung eines US-Shutdowns sorgt zunächst für Erleichterung bei den Anlegern.",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-mit-verlusten/100277649.html",
+        "title": "G20: Die erwartete Trump-Show und einige unerwartet konkrete Ergebnisse: Fünf Lehren des G20-Gipfels in Miami",
+        "summary": "Der von US-Präsident Trump inszenierte G20-Gipfel in Miami war in mehrfacher Hinsicht denkwürdig.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/g20-das-sind-die-fuenf-lehren-des-g20-gipfels-in-miami/100278093.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-        "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
-        "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+        "title": "Tesco plans grocery deliveries by drone",
+        "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+        "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Mietrechtskommission: Die beste Mietenbremse ist Bauen",
-        "summary": "Sowohl für Mieter als auch für Vermieter soll sich die Rechtslage verbessern, so rät es eine Kommission der Justizministerin.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/mietrechtskommission-die-beste-mietenbremse-ist-bauen-201774342.html",
+        "title": "österreich: Freispruch für Siegfried Wolf",
+        "summary": "Die Beweise im Korruptionsprozess um den Industriellen reichen nicht für eine Verurteilung.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/siegfried-wolf-freigesprochen-was-der-korruptionsprozess-ueber-oesterreichs-eliten-enthuellt-201777875.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Sachsen-Anhalt: BSW will AfD-Antrag auf Kündigung der Medienstaatsverträge zustimmen",
-        "summary": "Die AfD hat keine eigene Mehrheit im Landtag von Sachsen-Anhalt.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-bsw-will-kuendigung-der-medienstaatsvertraege-zustimmen/100277742.html",
+        "title": "+++ Ukraine-Krieg +++: Selenskyj bietet Rückzug bei Kriegsende an",
+        "summary": "US-Unterhändler reisen für Gefangenenaustausch nach Belarus +++ Macron und Selenskyj beraten über Raketenabwehrsystem +++ UN wirft Russland Kriegsverbrechen +++ Der Newsblog.",
+        "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-rueckzug-bei-kriegsende-an/27982126.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-        "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-        "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+        "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+        "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+        "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Resilienz-Bündnis im Ruhrgebiet: „Bei Drohnenangriffen 110 anzurufen, ist nicht die Lösung“",
-        "summary": "Ruhrgebietsunternehmen starten einen „Resilienz-Dialog“, um die Bevölkerung in Krisen zu schützen.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/dicht-besiedeltes-ruhrgebiet-verwundbar-durch-angriffe-auf-infrastruktur-201711829.html",
+        "title": "Schrumpfkurs: Europas Topkanzleien verlieren reihenweise Anwälte",
+        "summary": "CMS bleibt die größte Kanzlei innerhalb der EU, zählt aber fast zehn Prozent weniger Anwälte als im Vorjahr.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/europas-grosskanzleien-schrumpfen-acht-der-top-10-verlieren-anwaelte-201778604.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "+++ Ukraine-Krieg +++: EU-Staaten einigen sich auf 22. Sanktionspaket gegen Russland",
-        "summary": "Neue EU-Sanktionen könnten Ex-Kanzler Schröder treffen +++ EU-Staaten haben sich politisch auf ihr 22.",
-        "link": "https://www.handelsblatt.com/politik/international/ukraine-eu-staaten-einigen-sich-auf-22.-sanktionspaket-gegen-russland/27982126.html",
+        "title": "US-Börsen: Wall Street schließt im Minus – Dow Jones gibt gesamten Jahresgewinn ab",
+        "summary": "Sorgen um die KI-Branche haben die US-Börsen in den vergangenen Wochen immer wieder beschäftigt.",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-minus-dow-jones-gibt-gesamten-jahresgewinn-ab/100277990.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Trade wars, real wars and the economics of the G20",
-        "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-        "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+        "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+        "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+        "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -183,28 +183,28 @@
     "error": null,
     "data": [
       {
-        "title": "Historical Wind Tunnel Gallery",
-        "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels.",
-        "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+        "title": "The Ten Best Science Books of 2026",
+        "summary": "From one woman’s quest to find 64 butterfly species to the history of radio astronomy, these new books grabbed the attention of our science team this year",
+        "link": "https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2026-180989935/",
+        "source": "Smithsonian",
+        "publisher": "Smithsonian",
+        "category": "Wissenschaft"
+      },
+      {
+        "title": "Who gets trusted access to frontier AI during a disease outbreak?",
+        "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04086-9 Who gets trusted access to frontier AI during a disease outbreak?",
+        "link": "https://www.nature.com/articles/d41586-026-04086-9",
+        "source": "Nature News",
+        "publisher": "Nature",
+        "category": "Forschung"
+      },
+      {
+        "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+        "summary": "Editor’s note: This advisory was updated on Dec.",
+        "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
         "source": "NASA Breaking News",
         "publisher": "NASA",
         "category": "Raumfahrt"
-      },
-      {
-        "title": "The bird that eats like a cow",
-        "summary": "Why this evolutionary oddity still stumps scientists",
-        "link": "https://www.bbc.com/future/article/20261211-the-amazonian-stinkbird-the-bizarre-bird-that-eats-like-a-cow?ocid=global_future_rss",
-        "source": "BBC Future",
-        "publisher": "BBC",
-        "category": "Zukunft"
-      },
-      {
-        "title": "The AI clone economy",
-        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI.",
-        "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-        "source": "MIT Technology Review",
-        "publisher": "MIT",
-        "category": "Technologie"
       }
     ]
   }

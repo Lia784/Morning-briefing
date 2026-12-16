@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:57:14+00:00",
+  "generated_at": "2026-12-16T15:51:31+00:00",
   "date_label": "Wednesday, 16. December 2026",
   "indices": {
     "status": "ok",
@@ -8,32 +8,32 @@
       {
         "name": "DAX",
         "symbol": "^GDAXI",
-        "price": 25358.3203,
-        "change_pct": 0.17
+        "price": 24849.9492,
+        "change_pct": -1.16
       },
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 6893.46,
-        "change_pct": -1.3
+        "price": 6914.4102,
+        "change_pct": 0.3
       },
       {
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 23106.4277,
-        "change_pct": -0.87
+        "price": 23217.2012,
+        "change_pct": 0.48
       },
       {
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6075.1499,
-        "change_pct": -0.0
+        "price": 5957.3501,
+        "change_pct": -0.85
       },
       {
         "name": "Nikkei 225",
         "symbol": "^N225",
-        "price": 57307.3789,
-        "change_pct": -2.35
+        "price": 58198.2109,
+        "change_pct": -0.83
       }
     ]
   },
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 41260,
-        "usd": 44399,
-        "change_24h_pct": -2.89
+        "eur": 40065,
+        "usd": 42853,
+        "change_24h_pct": -4.49
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1289.01,
-        "usd": 1387.08,
-        "change_24h_pct": -0.28
+        "eur": 1234.12,
+        "usd": 1319.99,
+        "change_24h_pct": -4.15
       }
     ]
   },
@@ -64,38 +64,38 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.0763,
-        "change_pct": 0.19
+        "price": 1.0694,
+        "change_pct": -0.46
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8381,
-        "change_pct": 0.24
+        "price": 0.8383,
+        "change_pct": 0.26
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9337,
-        "change_pct": 0.29
+        "price": 0.9325,
+        "change_pct": 0.17
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 161.794,
-        "change_pct": 0.02
+        "price": 162.018,
+        "change_pct": 0.16
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 174.092,
-        "change_pct": 0.18
+        "price": 173.24,
+        "change_pct": -0.31
       },
       {
         "name": "US 10Y Rendite",
         "symbol": "^TNX",
-        "price": 4.839,
-        "change_pct": -0.41,
+        "price": 4.867,
+        "change_pct": 0.58,
         "unit": "%"
       }
     ]
@@ -105,73 +105,73 @@
     "error": null,
     "data": [
       {
-        "title": "Autohandel in den USA: Ein letzter Senator kämpft für Mercedes",
-        "summary": "Der US-Kongress will chinesische Autos verbannen.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/rand-paul-blockiert-us-gesetz-gegen-chinesische-autos-zum-schutz-von-mercedes-benz-201778282.html",
+        "title": "Unruhige Zeiten: Plötzlich sind Immobilien ein Risiko",
+        "summary": "Seit der Finanzkrise gab es nicht mehr so große Schwierigkeiten für Immobilienfonds.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/immobilienfonds-in-der-krise-ploetzlich-sind-immobilien-ein-risiko-201766506.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "G20: Die erwartete Trump-Show und einige unerwartet konkrete Ergebnisse: Fünf Lehren des G20-Gipfels in Miami",
-        "summary": "Der von US-Präsident Trump inszenierte G20-Gipfel in Miami war in mehrfacher Hinsicht denkwürdig.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/g20-das-sind-die-fuenf-lehren-des-g20-gipfels-in-miami/100278093.html",
+        "title": "Berliner Fintech: Kontist bekommt Probleme nach Cyberangriff nicht in den Griff – Kunden drohen mit Kündigung",
+        "summary": "Zahlreiche Kunden des Fintechs Kontist können noch immer keine Überweisungen tätigen.",
+        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cyberangriff-kontist-bekommt-probleme-nicht-geloest-kunden-verlieren-geduld/100278073.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Tesco plans grocery deliveries by drone",
-        "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-        "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+        "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+        "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+        "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "österreich: Freispruch für Siegfried Wolf",
-        "summary": "Die Beweise im Korruptionsprozess um den Industriellen reichen nicht für eine Verurteilung.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/siegfried-wolf-freigesprochen-was-der-korruptionsprozess-ueber-oesterreichs-eliten-enthuellt-201777875.html",
+        "title": "Bernd Lucke zur ersten AFD-Regierung: „Regierungsverantwortung diszipliniert das Parteivolk“",
+        "summary": "Bernd Lucke gründete 2013 die AfD mit, weil er die Euro-Rettungspolitik für falsch hielt, führte sie zwei Jahre und trat dann wieder aus.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/bernd-lucke-sind-sie-besorgt-dass-ulrich-siegmund-der-erste-afd-ministerpraesident-ist-accg-201769424.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "+++ Ukraine-Krieg +++: Selenskyj bietet Rückzug bei Kriegsende an",
-        "summary": "US-Unterhändler reisen für Gefangenenaustausch nach Belarus +++ Macron und Selenskyj beraten über Raketenabwehrsystem +++ UN wirft Russland Kriegsverbrechen +++ Der Newsblog.",
-        "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-rueckzug-bei-kriegsende-an/27982126.html",
+        "title": "Investitionsschutz: So will die Bundesregierung die Enteignungspläne der Linken stoppen",
+        "summary": "Das Bundeskabinett hat am Mittwoch Eckpunkte für ein Anti-Vergesellschaftungsgesetz beschlossen.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/enteignung-so-will-die-bundesregierung-die-plaene-der-linken-stoppen/100277961.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-        "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
-        "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+        "title": "What is happening to UK prices?",
+        "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+        "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Schrumpfkurs: Europas Topkanzleien verlieren reihenweise Anwälte",
-        "summary": "CMS bleibt die größte Kanzlei innerhalb der EU, zählt aber fast zehn Prozent weniger Anwälte als im Vorjahr.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/europas-grosskanzleien-schrumpfen-acht-der-top-10-verlieren-anwaelte-201778604.html",
+        "title": "Regierungskommission: So soll das Gesundheitssystem radikal reformiert werden",
+        "summary": "80 Milliarden Euro fehlen dem Gesundheitswesen im Jahr 2040, erwartet die Reformkommission der Bundesregierung.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/gesundheitsreform-so-soll-das-gesundheitssystem-radikal-reformiert-werden-accg-201776971.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "US-Börsen: Wall Street schließt im Minus – Dow Jones gibt gesamten Jahresgewinn ab",
-        "summary": "Sorgen um die KI-Branche haben die US-Börsen in den vergangenen Wochen immer wieder beschäftigt.",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-minus-dow-jones-gibt-gesamten-jahresgewinn-ab/100277990.html",
+        "title": "Vermögen: Wann sich ein Ehevertrag lohnt – und was er kostet",
+        "summary": "Ein Ehevertrag gilt als unromantisch.",
+        "link": "https://www.handelsblatt.com/finanzen/steuern-recht/recht/vermoegen-wann-eine-ehe-ohne-vertrag-teuer-enden-kann/100224359.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-        "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
-        "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+        "title": "Travelodge criticised for ending bookings for rough sleepers",
+        "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+        "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -183,17 +183,17 @@
     "error": null,
     "data": [
       {
-        "title": "The Ten Best Science Books of 2026",
-        "summary": "From one woman’s quest to find 64 butterfly species to the history of radio astronomy, these new books grabbed the attention of our science team this year",
-        "link": "https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2026-180989935/",
-        "source": "Smithsonian",
-        "publisher": "Smithsonian",
-        "category": "Wissenschaft"
+        "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology.",
+        "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+        "source": "MIT Technology Review",
+        "publisher": "MIT",
+        "category": "Technologie"
       },
       {
-        "title": "Who gets trusted access to frontier AI during a disease outbreak?",
-        "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04086-9 Who gets trusted access to frontier AI during a disease outbreak?",
-        "link": "https://www.nature.com/articles/d41586-026-04086-9",
+        "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
+        "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04137-1 Europe depends heavily on NASA to fly astronauts to space — now it has decided to end reliance on partners.",
+        "link": "https://www.nature.com/articles/d41586-026-04137-1",
         "source": "Nature News",
         "publisher": "Nature",
         "category": "Forschung"

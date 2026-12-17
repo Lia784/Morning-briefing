@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T15:51:31+00:00",
-  "date_label": "Wednesday, 16. December 2026",
+  "generated_at": "2026-12-17T11:29:43+00:00",
+  "date_label": "Thursday, 17. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -8,32 +8,32 @@
       {
         "name": "DAX",
         "symbol": "^GDAXI",
-        "price": 24849.9492,
-        "change_pct": -1.16
+        "price": 25082.5996,
+        "change_pct": 1.04
       },
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 6914.4102,
-        "change_pct": 0.3
+        "price": 6974.0801,
+        "change_pct": 1.17
       },
       {
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 23217.2012,
-        "change_pct": 0.48
+        "price": 23448.5,
+        "change_pct": 1.48
       },
       {
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 5957.3501,
-        "change_pct": -0.85
+        "price": 6021.6602,
+        "change_pct": 1.23
       },
       {
         "name": "Nikkei 225",
         "symbol": "^N225",
-        "price": 58198.2109,
-        "change_pct": -0.83
+        "price": 59765.9609,
+        "change_pct": 2.99
       }
     ]
   },
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 40065,
-        "usd": 42853,
-        "change_24h_pct": -4.49
+        "eur": 42706,
+        "usd": 45697,
+        "change_24h_pct": 3.94
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1234.12,
-        "usd": 1319.99,
-        "change_24h_pct": -4.15
+        "eur": 1339.11,
+        "usd": 1432.88,
+        "change_24h_pct": 4.09
       }
     ]
   },
@@ -64,38 +64,38 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.0694,
-        "change_pct": -0.46
+        "price": 1.0701,
+        "change_pct": -0.55
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8383,
-        "change_pct": 0.26
+        "price": 0.837,
+        "change_pct": -0.11
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9325,
-        "change_pct": 0.17
+        "price": 0.9298,
+        "change_pct": -0.44
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 162.018,
-        "change_pct": 0.16
+        "price": 161.913,
+        "change_pct": 0.07
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 173.24,
-        "change_pct": -0.31
+        "price": 173.217,
+        "change_pct": -0.5
       },
       {
         "name": "US 10Y Rendite",
         "symbol": "^TNX",
-        "price": 4.867,
-        "change_pct": 0.58,
+        "price": 4.895,
+        "change_pct": 1.16,
         "unit": "%"
       }
     ]
@@ -105,73 +105,73 @@
     "error": null,
     "data": [
       {
-        "title": "Unruhige Zeiten: Plötzlich sind Immobilien ein Risiko",
-        "summary": "Seit der Finanzkrise gab es nicht mehr so große Schwierigkeiten für Immobilienfonds.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/immobilienfonds-in-der-krise-ploetzlich-sind-immobilien-ein-risiko-201766506.html",
+        "title": "Yoshua Bengio: KI-Agenten haben ein Motiv, sich unserer Kontrolle zu entziehen – bald könnten sie die Mittel haben",
+        "summary": "Der gegenwärtige Wettlauf um KI ist verantwortungslos und hochgefährlich.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/yoshua-bengio-ki-agenten-haben-ein-motiv-sich-unserer-kontrolle-zu-entziehen-accg-201780932.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Berliner Fintech: Kontist bekommt Probleme nach Cyberangriff nicht in den Griff – Kunden drohen mit Kündigung",
-        "summary": "Zahlreiche Kunden des Fintechs Kontist können noch immer keine Überweisungen tätigen.",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cyberangriff-kontist-bekommt-probleme-nicht-geloest-kunden-verlieren-geduld/100278073.html",
+        "title": "Dax aktuell: Dax notiert über 25.000-Punkte – Warten auf EZB-Zinsentscheid",
+        "summary": "Der Dax erobert mit einem Plus von einem Prozent 25.000-Punkte-Marke zurück.",
+        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278491.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-        "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-        "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+        "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+        "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+        "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Bernd Lucke zur ersten AFD-Regierung: „Regierungsverantwortung diszipliniert das Parteivolk“",
-        "summary": "Bernd Lucke gründete 2013 die AfD mit, weil er die Euro-Rettungspolitik für falsch hielt, führte sie zwei Jahre und trat dann wieder aus.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/bernd-lucke-sind-sie-besorgt-dass-ulrich-siegmund-der-erste-afd-ministerpraesident-ist-accg-201769424.html",
+        "title": "Reform des Gesundheitssystems: Hausärzte: „Viele gute Vorschläge“ – Pharmabranche: „Angriff auf Versorgung“",
+        "summary": "Fachleute legen der Regierung einen Reformkatalog vor.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/76-empfehlungen-wie-das-gesundheitssystem-bezahlbar-bleiben-soll-201780746.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Investitionsschutz: So will die Bundesregierung die Enteignungspläne der Linken stoppen",
-        "summary": "Das Bundeskabinett hat am Mittwoch Eckpunkte für ein Anti-Vergesellschaftungsgesetz beschlossen.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/enteignung-so-will-die-bundesregierung-die-plaene-der-linken-stoppen/100277961.html",
+        "title": "Mietrecht: Bundestag schränkt Ausnahmen von der Mietpreisbremse ein",
+        "summary": "Möbelzuschlag, Kurzzeitverträge und Indexmieten: Was sich für Mieter ändert – und warum der Mieterbund trotz Zustimmung noch weitere Schritte verlangt.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/mietrecht-bundestag-schraenkt-ausnahmen-von-der-mietpreisbremse-ein/100278577.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "What is happening to UK prices?",
-        "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-        "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+        "title": "Interest rate vote on knife-edge ahead of decision",
+        "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+        "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Regierungskommission: So soll das Gesundheitssystem radikal reformiert werden",
-        "summary": "80 Milliarden Euro fehlen dem Gesundheitswesen im Jahr 2040, erwartet die Reformkommission der Bundesregierung.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/gesundheitsreform-so-soll-das-gesundheitssystem-radikal-reformiert-werden-accg-201776971.html",
+        "title": "Netzagentur Warnt: Ohne neue Kapazitäten drohen von 2030 an Stromlücken",
+        "summary": "Die Bundesregierung plant neue Gaskraftwerke – doch die müssen erst gebaut werden.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/bundesnetzagentur-warnt-ohne-neue-kapazitaeten-drohen-von-2030-an-stromluecken-201781018.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Vermögen: Wann sich ein Ehevertrag lohnt – und was er kostet",
-        "summary": "Ein Ehevertrag gilt als unromantisch.",
-        "link": "https://www.handelsblatt.com/finanzen/steuern-recht/recht/vermoegen-wann-eine-ehe-ohne-vertrag-teuer-enden-kann/100224359.html",
+        "title": "Social Media: EU verhängt fast zwei Milliarden Euro Strafe gegen Tiktok",
+        "summary": "Die EU-Kommission geht gegen den gesundheitsgefährdenden Sog der Social-Media-App vor und belegt den Mutterkonzern Bytedance mit der bisher höchsten Strafe unter ihrem neuen Digitalgesetz.",
+        "link": "https://www.handelsblatt.com/politik/international/social-media-eu-verhaengt-fast-zwei-milliarden-euro-strafe-gegen-tiktok/100278409.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Travelodge criticised for ending bookings for rough sleepers",
-        "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
-        "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+        "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+        "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+        "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -183,28 +183,28 @@
     "error": null,
     "data": [
       {
-        "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology.",
-        "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-        "source": "MIT Technology Review",
-        "publisher": "MIT",
-        "category": "Technologie"
+        "title": "Creatine may help build muscle and strength even without exercise",
+        "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program.",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+        "source": "ScienceDaily – Neurowissenschaft",
+        "publisher": "ScienceDaily",
+        "category": "Neurowissenschaft"
       },
       {
-        "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
-        "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04137-1 Europe depends heavily on NASA to fly astronauts to space — now it has decided to end reliance on partners.",
-        "link": "https://www.nature.com/articles/d41586-026-04137-1",
-        "source": "Nature News",
-        "publisher": "Nature",
-        "category": "Forschung"
+        "title": "Kutjevo Wine Cellar (1232) in Kutjevo, Croatia",
+        "summary": "In the Slavonian town of Kutjevo, Cistercian monks founded an abbey in 1232.",
+        "link": "https://www.atlasobscura.com/places/kutjevo-wine-cellar-1232",
+        "source": "Atlas Obscura",
+        "publisher": "Atlas Obscura",
+        "category": "Entdeckung"
       },
       {
-        "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-        "summary": "Editor’s note: This advisory was updated on Dec.",
-        "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-        "source": "NASA Breaking News",
-        "publisher": "NASA",
-        "category": "Raumfahrt"
+        "title": "Earth's Biggest Migration Happens in the Ocean's Twilight Zone. But These Vertical Movements of Plankton, Shrimp and Fish Are in Peril, With the Whole Ecosystem at Stake",
+        "summary": "Every night, countless creatures travel from the deep ocean to the surface to feed.",
+        "link": "https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/",
+        "source": "Smithsonian",
+        "publisher": "Smithsonian",
+        "category": "Wissenschaft"
       }
     ]
   }

@@ -1,39 +1,33 @@
 {
-  "generated_at": "2026-12-17T11:29:43+00:00",
-  "date_label": "Thursday, 17. December 2026",
+  "generated_at": "2026-12-18T10:58:43+00:00",
+  "date_label": "Friday, 18. December 2026",
   "indices": {
     "status": "ok",
-    "error": null,
+    "error": "Teilweise nicht verfügbar: ^IXIC",
     "data": [
       {
         "name": "DAX",
         "symbol": "^GDAXI",
-        "price": 25082.5996,
-        "change_pct": 1.04
+        "price": 25318.8008,
+        "change_pct": 0.57
       },
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 6974.0801,
-        "change_pct": 1.17
-      },
-      {
-        "name": "Nasdaq",
-        "symbol": "^IXIC",
-        "price": 23448.5,
-        "change_pct": 1.48
+        "price": 7196.6001,
+        "change_pct": 3.19
       },
       {
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6021.6602,
-        "change_pct": 1.23
+        "price": 6081.6401,
+        "change_pct": 0.5
       },
       {
         "name": "Nikkei 225",
         "symbol": "^N225",
-        "price": 59765.9609,
-        "change_pct": 2.99
+        "price": 60482.3516,
+        "change_pct": 1.2
       }
     ]
   },
@@ -44,16 +38,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 42706,
-        "usd": 45697,
-        "change_24h_pct": 3.94
+        "eur": 41603,
+        "usd": 44587,
+        "change_24h_pct": -1.91
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1339.11,
-        "usd": 1432.88,
-        "change_24h_pct": 4.09
+        "eur": 1342.72,
+        "usd": 1439.02,
+        "change_24h_pct": 1.01
       }
     ]
   },
@@ -64,38 +58,38 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.0701,
-        "change_pct": -0.55
+        "price": 1.072,
+        "change_pct": 0.46
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.837,
-        "change_pct": -0.11
+        "price": 0.8375,
+        "change_pct": 0.14
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9298,
-        "change_pct": -0.44
+        "price": 0.9295,
+        "change_pct": -0.18
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 161.913,
-        "change_pct": 0.07
+        "price": 161.428,
+        "change_pct": -0.44
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 173.217,
-        "change_pct": -0.5
+        "price": 173.013,
+        "change_pct": -0.01
       },
       {
         "name": "US 10Y Rendite",
         "symbol": "^TNX",
-        "price": 4.895,
-        "change_pct": 1.16,
+        "price": 4.971,
+        "change_pct": 1.55,
         "unit": "%"
       }
     ]
@@ -105,73 +99,73 @@
     "error": null,
     "data": [
       {
-        "title": "Yoshua Bengio: KI-Agenten haben ein Motiv, sich unserer Kontrolle zu entziehen – bald könnten sie die Mittel haben",
-        "summary": "Der gegenwärtige Wettlauf um KI ist verantwortungslos und hochgefährlich.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/yoshua-bengio-ki-agenten-haben-ein-motiv-sich-unserer-kontrolle-zu-entziehen-accg-201780932.html",
+        "title": "Kolumne „Hanks Welt“: Die Kunst des gepflegten Niedergangs",
+        "summary": "Eine kleine Theorie der wirtschaftspolitischen Realitätsverleugnung.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/hanks-welt/rainer-hank-ueber-merz-schwesig-und-reformen-die-kunst-des-gepflegten-niedergangs-accg-201763397.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Dax aktuell: Dax notiert über 25.000-Punkte – Warten auf EZB-Zinsentscheid",
-        "summary": "Der Dax erobert mit einem Plus von einem Prozent 25.000-Punkte-Marke zurück.",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-nach-schwachen-konjunkturdaten-im-minus/100278491.html",
+        "title": "Versand: Briefporto steigt so stark wie noch nie",
+        "summary": "Alle zwei Jahre werden die Preise für den Briefversand neu festgelegt.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/versand-briefporto-steigt-so-stark-wie-noch-nie/100278940.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-        "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-        "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+        "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+        "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+        "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Reform des Gesundheitssystems: Hausärzte: „Viele gute Vorschläge“ – Pharmabranche: „Angriff auf Versorgung“",
-        "summary": "Fachleute legen der Regierung einen Reformkatalog vor.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/76-empfehlungen-wie-das-gesundheitssystem-bezahlbar-bleiben-soll-201780746.html",
+        "title": "Neue SPD-Spitze: Das Duo gegen Blau – oder doch gegen Schwarz?",
+        "summary": "Mit Manuela Schwesig und Hubertus Heil an der Spitze der SPD wird die Einigung mit der Union auf Reformen nicht einfacher.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/schwesig-und-heil-als-spd-doppelspitze-duo-gegen-blau-oder-doch-gegen-schwarz-201782478.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Mietrecht: Bundestag schränkt Ausnahmen von der Mietpreisbremse ein",
-        "summary": "Möbelzuschlag, Kurzzeitverträge und Indexmieten: Was sich für Mieter ändert – und warum der Mieterbund trotz Zustimmung noch weitere Schritte verlangt.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/mietrecht-bundestag-schraenkt-ausnahmen-von-der-mietpreisbremse-ein/100278577.html",
+        "title": "Konjunktur: Bundesbank erwartet anhaltenden Aufschwung – Inflation bleibt hoch",
+        "summary": "Bundesbank-Fachleute betrachten etwa die generative künstliche Intelligenz als möglichen Treiber für die Produktivitätsentwicklung.",
+        "link": "https://www.handelsblatt.com/politik/konjunktur/konjunktur-bundesbank-erwartet-anhaltenden-aufschwung/100278935.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Interest rate vote on knife-edge ahead of decision",
-        "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
-        "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+        "title": "Why some cyclists run red lights - and what could stop them",
+        "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+        "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Netzagentur Warnt: Ohne neue Kapazitäten drohen von 2030 an Stromlücken",
-        "summary": "Die Bundesregierung plant neue Gaskraftwerke – doch die müssen erst gebaut werden.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/bundesnetzagentur-warnt-ohne-neue-kapazitaeten-drohen-von-2030-an-stromluecken-201781018.html",
+        "title": "Chefs von Mercedes und Lufthansa: Källenius: „Als Neu-Deutscher muss ich sagen, man hat hier eine Neigung zur Selbstkritik“",
+        "summary": "140 Jahre Automobil bei Mercedes, 100 Jahre Lufthansa: Die Chefs Ola Källenius und Carsten Spohr sprechen über die Stimmung in Deutschland, Fehler in der Klimapolitik – und die Mobilität der Zukunft.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ola-kaellenius-und-carsten-spohr-vom-deutschen-markt-allein-koennen-wir-nicht-mehr-leben-accg-201779756.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Social Media: EU verhängt fast zwei Milliarden Euro Strafe gegen Tiktok",
-        "summary": "Die EU-Kommission geht gegen den gesundheitsgefährdenden Sog der Social-Media-App vor und belegt den Mutterkonzern Bytedance mit der bisher höchsten Strafe unter ihrem neuen Digitalgesetz.",
-        "link": "https://www.handelsblatt.com/politik/international/social-media-eu-verhaengt-fast-zwei-milliarden-euro-strafe-gegen-tiktok/100278409.html",
+        "title": "Globus: Schröder lässt sein Aufsichtsratsmandat bei Hyperglobus ruhen",
+        "summary": "Trotz internationaler Kritik hatte der Ex-Kanzler den Aufseherposten bei der russischen Supermarktkette angetreten.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/globus-schroeder-laesst-sein-aufsichtsratsmandat-bei-hyperglobus-ruhen/100278919.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-        "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-        "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+        "title": "We have never seen this many cyber-attacks. This is why they're happening",
+        "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+        "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -183,28 +177,28 @@
     "error": null,
     "data": [
       {
-        "title": "Creatine may help build muscle and strength even without exercise",
-        "summary": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program.",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
-        "source": "ScienceDaily – Neurowissenschaft",
+        "title": "5 things Stanford scientists say you’re getting wrong about protein",
+        "summary": "From protein-packed potato chips to fortified bottled water, America’s obsession with protein has reached extraordinary levels.",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
+        "source": "ScienceDaily – Gesundheit",
         "publisher": "ScienceDaily",
-        "category": "Neurowissenschaft"
+        "category": "Medizin"
       },
       {
-        "title": "Kutjevo Wine Cellar (1232) in Kutjevo, Croatia",
-        "summary": "In the Slavonian town of Kutjevo, Cistercian monks founded an abbey in 1232.",
-        "link": "https://www.atlasobscura.com/places/kutjevo-wine-cellar-1232",
-        "source": "Atlas Obscura",
-        "publisher": "Atlas Obscura",
-        "category": "Entdeckung"
+        "title": "Naked mole rats can breathe through their skin",
+        "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04132-6 A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which live in deep burrows where fresh air is scarce.",
+        "link": "https://www.nature.com/articles/d41586-026-04132-6",
+        "source": "Nature News",
+        "publisher": "Nature",
+        "category": "Forschung"
       },
       {
-        "title": "Earth's Biggest Migration Happens in the Ocean's Twilight Zone. But These Vertical Movements of Plankton, Shrimp and Fish Are in Peril, With the Whole Ecosystem at Stake",
-        "summary": "Every night, countless creatures travel from the deep ocean to the surface to feed.",
-        "link": "https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/",
-        "source": "Smithsonian",
-        "publisher": "Smithsonian",
-        "category": "Wissenschaft"
+        "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+        "summary": "Poor Demi Moore.",
+        "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+        "source": "MIT Technology Review",
+        "publisher": "MIT",
+        "category": "Technologie"
       }
     ]
   }

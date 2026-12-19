@@ -1,27 +1,33 @@
 {
-  "generated_at": "2026-12-18T10:58:43+00:00",
-  "date_label": "Friday, 18. December 2026",
+  "generated_at": "2026-12-19T10:30:28+00:00",
+  "date_label": "Saturday, 19. December 2026",
   "indices": {
     "status": "ok",
-    "error": "Teilweise nicht verfügbar: ^IXIC",
+    "error": null,
     "data": [
       {
         "name": "DAX",
         "symbol": "^GDAXI",
-        "price": 25318.8008,
-        "change_pct": 0.57
+        "price": 25464.8809,
+        "change_pct": 1.15
       },
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7196.6001,
-        "change_pct": 3.19
+        "price": 7301.3301,
+        "change_pct": 1.46
+      },
+      {
+        "name": "Nasdaq",
+        "symbol": "^IXIC",
+        "price": 24888.1797,
+        "change_pct": 1.92
       },
       {
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6081.6401,
-        "change_pct": 0.5
+        "price": 6120.5898,
+        "change_pct": 1.15
       },
       {
         "name": "Nikkei 225",
@@ -38,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 41603,
-        "usd": 44587,
-        "change_24h_pct": -1.91
+        "eur": 43911,
+        "usd": 46868,
+        "change_24h_pct": 6.44
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1342.72,
-        "usd": 1439.02,
-        "change_24h_pct": 1.01
+        "eur": 1462.1,
+        "usd": 1560.57,
+        "change_24h_pct": 10.07
       }
     ]
   },
@@ -58,38 +64,38 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.072,
-        "change_pct": 0.46
+        "price": 1.0669,
+        "change_pct": -0.58
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8375,
-        "change_pct": 0.14
+        "price": 0.8352,
+        "change_pct": -0.44
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9295,
-        "change_pct": -0.18
+        "price": 0.9301,
+        "change_pct": -0.12
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 161.428,
-        "change_pct": -0.44
+        "price": 161.496,
+        "change_pct": -0.4
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 173.013,
-        "change_pct": -0.01
+        "price": 172.305,
+        "change_pct": -0.57
       },
       {
         "name": "US 10Y Rendite",
         "symbol": "^TNX",
-        "price": 4.971,
-        "change_pct": 1.55,
+        "price": 4.979,
+        "change_pct": 0.16,
         "unit": "%"
       }
     ]
@@ -99,23 +105,47 @@
     "error": null,
     "data": [
       {
-        "title": "Kolumne „Hanks Welt“: Die Kunst des gepflegten Niedergangs",
-        "summary": "Eine kleine Theorie der wirtschaftspolitischen Realitätsverleugnung.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/hanks-welt/rainer-hank-ueber-merz-schwesig-und-reformen-die-kunst-des-gepflegten-niedergangs-accg-201763397.html",
+        "title": "F.A.Z.-Serie Schneller schlau: Kein Luxus ohne Frankreich",
+        "summary": "Der Luxusmarkt ist bis auf wenige Ausnahmen fest in französischer Hand.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/schneller-schlau/hermes-lvmh-kering-kein-luxus-ohne-frankreich-201790126.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Versand: Briefporto steigt so stark wie noch nie",
-        "summary": "Alle zwei Jahre werden die Preise für den Briefversand neu festgelegt.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/versand-briefporto-steigt-so-stark-wie-noch-nie/100278940.html",
+        "title": "+++ Bundespolitik +++: Dobrindt will Bund-Länder-Kommission zum AfD-Verbotsverfahren offenbar nicht einberufen",
+        "summary": "MDR-Intendant: „Wir sind kein Regierungsfunk“ +++ Merz: „Wir tun alles, damit Weihnachtsmärkte sicher bleiben“ +++ 21 Krankenkassen wollen Beiträge 2027 senken +++ Der Newsblog.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-afdverbot-dobrindt-haelt-arbeitsgruppe-fuer-den-falschen-weg/100137034.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+        "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+        "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+        "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publisher": "BBC",
+        "category": ""
+      },
+      {
+        "title": "„Formular-Wahnsinn“: Hausärzte kritisieren Teilkrankschreibung als realitätsfern",
+        "summary": "Die neuen Regeln für eine Teilkrankschreibung seien „ein Bürokratieturbo für unsere Praxen“, klagt der Hausärzteverband.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-accg-201790971.html",
+        "source": "FAZ Wirtschaft",
+        "publisher": "FAZ",
+        "category": ""
+      },
+      {
+        "title": "Rüstungsboom: US-Drohnenbauer Red Cat sichert sich Mehrheit an Steyr Motors aus Österreich",
+        "summary": "Der US-Drohnenkonzern Red Cat hat sich die Mehrheit an Steyr Motors gesichert.",
+        "link": "https://www.handelsblatt.com/unternehmen/industrie/uebernahme-us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors/100279137.html",
+        "source": "Handelsblatt",
+        "publisher": "Handelsblatt",
+        "category": ""
+      },
+      {
+        "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
         "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
         "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
@@ -123,17 +153,17 @@
         "category": ""
       },
       {
-        "title": "Neue SPD-Spitze: Das Duo gegen Blau – oder doch gegen Schwarz?",
-        "summary": "Mit Manuela Schwesig und Hubertus Heil an der Spitze der SPD wird die Einigung mit der Union auf Reformen nicht einfacher.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/schwesig-und-heil-als-spd-doppelspitze-duo-gegen-blau-oder-doch-gegen-schwarz-201782478.html",
+        "title": "Mängel und Versäumnisse: Ärger wegen Arbeitsbedingungen auf BYD-Baustelle in Ungarn",
+        "summary": "Ungarns Behörden verhängen Bußgelder wegen arbeitsrechtlicher Mängel und Versäumnisse.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/byd-werk-in-ungarn-schwere-vorwuerfe-gegen-arbeitsbedingungen-auf-der-baustelle-201785970.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Konjunktur: Bundesbank erwartet anhaltenden Aufschwung – Inflation bleibt hoch",
-        "summary": "Bundesbank-Fachleute betrachten etwa die generative künstliche Intelligenz als möglichen Treiber für die Produktivitätsentwicklung.",
-        "link": "https://www.handelsblatt.com/politik/konjunktur/konjunktur-bundesbank-erwartet-anhaltenden-aufschwung/100278935.html",
+        "title": "Guterres-Nachfolge: Verwaltungsexpertin aus Guyana könnte vorläufig UN führen",
+        "summary": "Monatelang versuchten die Staaten im UN-Sicherheitsrat sich auf einen neuen UN-Generalsekretär zu einigen.",
+        "link": "https://www.handelsblatt.com/politik/international/guterres-nachfolge-verwaltungsexpertin-aus-guyana-koennte-vorlaeufig-un-fuehren/100279135.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
@@ -145,30 +175,6 @@
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
-      },
-      {
-        "title": "Chefs von Mercedes und Lufthansa: Källenius: „Als Neu-Deutscher muss ich sagen, man hat hier eine Neigung zur Selbstkritik“",
-        "summary": "140 Jahre Automobil bei Mercedes, 100 Jahre Lufthansa: Die Chefs Ola Källenius und Carsten Spohr sprechen über die Stimmung in Deutschland, Fehler in der Klimapolitik – und die Mobilität der Zukunft.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ola-kaellenius-und-carsten-spohr-vom-deutschen-markt-allein-koennen-wir-nicht-mehr-leben-accg-201779756.html",
-        "source": "FAZ Wirtschaft",
-        "publisher": "FAZ",
-        "category": ""
-      },
-      {
-        "title": "Globus: Schröder lässt sein Aufsichtsratsmandat bei Hyperglobus ruhen",
-        "summary": "Trotz internationaler Kritik hatte der Ex-Kanzler den Aufseherposten bei der russischen Supermarktkette angetreten.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/globus-schroeder-laesst-sein-aufsichtsratsmandat-bei-hyperglobus-ruhen/100278919.html",
-        "source": "Handelsblatt",
-        "publisher": "Handelsblatt",
-        "category": ""
-      },
-      {
-        "title": "We have never seen this many cyber-attacks. This is why they're happening",
-        "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-        "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "publisher": "BBC",
-        "category": ""
       }
     ]
   },
@@ -177,20 +183,12 @@
     "error": null,
     "data": [
       {
-        "title": "5 things Stanford scientists say you’re getting wrong about protein",
-        "summary": "From protein-packed potato chips to fortified bottled water, America’s obsession with protein has reached extraordinary levels.",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
-        "source": "ScienceDaily – Gesundheit",
+        "title": "Your voice may reveal how fast your brain and body are aging",
+        "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia.",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+        "source": "ScienceDaily – Neurowissenschaft",
         "publisher": "ScienceDaily",
-        "category": "Medizin"
-      },
-      {
-        "title": "Naked mole rats can breathe through their skin",
-        "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04132-6 A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which live in deep burrows where fresh air is scarce.",
-        "link": "https://www.nature.com/articles/d41586-026-04132-6",
-        "source": "Nature News",
-        "publisher": "Nature",
-        "category": "Forschung"
+        "category": "Neurowissenschaft"
       },
       {
         "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
@@ -199,6 +197,14 @@
         "source": "MIT Technology Review",
         "publisher": "MIT",
         "category": "Technologie"
+      },
+      {
+        "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+        "summary": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-w Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+        "link": "https://www.nature.com/articles/s41586-026-11216-w",
+        "source": "Nature News",
+        "publisher": "Nature",
+        "category": "Forschung"
       }
     ]
   }

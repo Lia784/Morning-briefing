@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T10:30:28+00:00",
-  "date_label": "Saturday, 19. December 2026",
+  "generated_at": "2026-12-20T10:38:08+00:00",
+  "date_label": "Sunday, 20. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 43911,
-        "usd": 46868,
-        "change_24h_pct": 6.44
+        "eur": 43421,
+        "usd": 46323,
+        "change_24h_pct": -1.35
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1462.1,
-        "usd": 1560.57,
-        "change_24h_pct": 10.07
+        "eur": 1452.97,
+        "usd": 1550.11,
+        "change_24h_pct": -0.87
       }
     ]
   },
@@ -105,17 +105,65 @@
     "error": null,
     "data": [
       {
-        "title": "F.A.Z.-Serie Schneller schlau: Kein Luxus ohne Frankreich",
-        "summary": "Der Luxusmarkt ist bis auf wenige Ausnahmen fest in französischer Hand.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/schneller-schlau/hermes-lvmh-kering-kein-luxus-ohne-frankreich-201790126.html",
+        "title": "Automobilkrise: Warum der Mercedes-Deal den Industriestandort nicht rettet",
+        "summary": "Unternehmen und Arbeitnehmer haben für beide Seiten schmerzhafte Kompromisse vereinbart.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/mercedes-einigung-warum-der-deal-den-industriestandort-deutschland-nicht-rettet-201781768.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "+++ Bundespolitik +++: Dobrindt will Bund-Länder-Kommission zum AfD-Verbotsverfahren offenbar nicht einberufen",
-        "summary": "MDR-Intendant: „Wir sind kein Regierungsfunk“ +++ Merz: „Wir tun alles, damit Weihnachtsmärkte sicher bleiben“ +++ 21 Krankenkassen wollen Beiträge 2027 senken +++ Der Newsblog.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-afdverbot-dobrindt-haelt-arbeitsgruppe-fuer-den-falschen-weg/100137034.html",
+        "title": "Stimmungsbild: Umfrage zeigt – Es war es ein schlechtes Jahr für Deutschland",
+        "summary": "Krisen und Kriege im Ausland, hohe Energiepreise und AfD-Debatten im Inland: Die Deutschen schauen eher negativ auf 2026.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/stimmungsbild-umfrage-zeigt-es-war-es-ein-schlechtes-jahr-fuer-deutschland/100279239.html",
+        "source": "Handelsblatt",
+        "publisher": "Handelsblatt",
+        "category": ""
+      },
+      {
+        "title": "Iran bans sale of GTA 6 over violence and nudity",
+        "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+        "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publisher": "BBC",
+        "category": ""
+      },
+      {
+        "title": "Partner aus Fernost: Wie ein chinesischer Autohersteller Opel kapert",
+        "summary": "Keine chinesische Automarke ist dieses Jahr in Europa so stark gewachsen wie Leapmotor.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/leapmotor-und-opel-wird-die-deutsche-traditionsmarke-von-chinesen-gekapert-201733176.html",
+        "source": "FAZ Wirtschaft",
+        "publisher": "FAZ",
+        "category": ""
+      },
+      {
+        "title": "Industrie: Grohe führte den japanischen Badhersteller Lixil einst in die Krise – jetzt wächst die Marke",
+        "summary": "Drei Milliarden Euro zahlte der Bau- und Sanitärkonzern Lixil für die deutsche Marke.",
+        "link": "https://www.handelsblatt.com/unternehmen/industrie-grohe-fuehrte-lixil-in-die-krise-jetzt-waechst-die-marke/100278593.html",
+        "source": "Handelsblatt",
+        "publisher": "Handelsblatt",
+        "category": ""
+      },
+      {
+        "title": "I asked an AI bot to make my phone calls. Here's what happened",
+        "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+        "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publisher": "BBC",
+        "category": ""
+      },
+      {
+        "title": "Wichtiger Verkehrsknoten: Deutsche Bahn kauft Leipziger Hauptbahnhof zurück",
+        "summary": "Die Bahn wird wieder Eigentürmerin des größten Kopfbahnhofs in Europa.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-accg-201792981.html",
+        "source": "FAZ Wirtschaft",
+        "publisher": "FAZ",
+        "category": ""
+      },
+      {
+        "title": "Maschinenbau: Warum die Regierung der Trumpf-Chefin „wenig Hoffnung“ macht",
+        "summary": "Die Chefin des Laserspezialisten ist besorgt um die Lage des Landes.",
+        "link": "https://www.handelsblatt.com/unternehmen/industrie/maschinenbau-warum-die-regierung-der-trumpf-chefin-wenig-hoffnung-macht/100279235.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
@@ -127,54 +175,6 @@
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
-      },
-      {
-        "title": "„Formular-Wahnsinn“: Hausärzte kritisieren Teilkrankschreibung als realitätsfern",
-        "summary": "Die neuen Regeln für eine Teilkrankschreibung seien „ein Bürokratieturbo für unsere Praxen“, klagt der Hausärzteverband.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-accg-201790971.html",
-        "source": "FAZ Wirtschaft",
-        "publisher": "FAZ",
-        "category": ""
-      },
-      {
-        "title": "Rüstungsboom: US-Drohnenbauer Red Cat sichert sich Mehrheit an Steyr Motors aus Österreich",
-        "summary": "Der US-Drohnenkonzern Red Cat hat sich die Mehrheit an Steyr Motors gesichert.",
-        "link": "https://www.handelsblatt.com/unternehmen/industrie/uebernahme-us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors/100279137.html",
-        "source": "Handelsblatt",
-        "publisher": "Handelsblatt",
-        "category": ""
-      },
-      {
-        "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-        "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-        "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "publisher": "BBC",
-        "category": ""
-      },
-      {
-        "title": "Mängel und Versäumnisse: Ärger wegen Arbeitsbedingungen auf BYD-Baustelle in Ungarn",
-        "summary": "Ungarns Behörden verhängen Bußgelder wegen arbeitsrechtlicher Mängel und Versäumnisse.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/byd-werk-in-ungarn-schwere-vorwuerfe-gegen-arbeitsbedingungen-auf-der-baustelle-201785970.html",
-        "source": "FAZ Wirtschaft",
-        "publisher": "FAZ",
-        "category": ""
-      },
-      {
-        "title": "Guterres-Nachfolge: Verwaltungsexpertin aus Guyana könnte vorläufig UN führen",
-        "summary": "Monatelang versuchten die Staaten im UN-Sicherheitsrat sich auf einen neuen UN-Generalsekretär zu einigen.",
-        "link": "https://www.handelsblatt.com/politik/international/guterres-nachfolge-verwaltungsexpertin-aus-guyana-koennte-vorlaeufig-un-fuehren/100279135.html",
-        "source": "Handelsblatt",
-        "publisher": "Handelsblatt",
-        "category": ""
-      },
-      {
-        "title": "Why some cyclists run red lights - and what could stop them",
-        "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-        "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "publisher": "BBC",
-        "category": ""
       }
     ]
   },
@@ -183,28 +183,28 @@
     "error": null,
     "data": [
       {
-        "title": "Your voice may reveal how fast your brain and body are aging",
-        "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia.",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-        "source": "ScienceDaily – Neurowissenschaft",
-        "publisher": "ScienceDaily",
-        "category": "Neurowissenschaft"
+        "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+        "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
+        "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+        "source": "NASA Breaking News",
+        "publisher": "NASA",
+        "category": "Raumfahrt"
       },
       {
-        "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-        "summary": "Poor Demi Moore.",
-        "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+        "title": "The shocking methane math of the data center boom",
+        "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas.",
+        "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
         "source": "MIT Technology Review",
         "publisher": "MIT",
         "category": "Technologie"
       },
       {
-        "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
-        "summary": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-w Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
-        "link": "https://www.nature.com/articles/s41586-026-11216-w",
-        "source": "Nature News",
-        "publisher": "Nature",
-        "category": "Forschung"
+        "title": "How lab-made lightning is making clean fertiliser",
+        "summary": "How plasma technology could transform the way we produce food",
+        "link": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels?ocid=global_future_rss",
+        "source": "BBC Future",
+        "publisher": "BBC",
+        "category": "Zukunft"
       }
     ]
   }

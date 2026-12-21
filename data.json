@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T10:38:08+00:00",
-  "date_label": "Sunday, 20. December 2026",
+  "generated_at": "2026-12-21T12:44:00+00:00",
+  "date_label": "Monday, 21. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -8,8 +8,8 @@
       {
         "name": "DAX",
         "symbol": "^GDAXI",
-        "price": 25464.8809,
-        "change_pct": 1.15
+        "price": 25780.2109,
+        "change_pct": 1.24
       },
       {
         "name": "S&P 500",
@@ -26,14 +26,14 @@
       {
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6120.5898,
-        "change_pct": 1.15
+        "price": 6170.6099,
+        "change_pct": 0.82
       },
       {
         "name": "Nikkei 225",
         "symbol": "^N225",
-        "price": 60482.3516,
-        "change_pct": 1.2
+        "price": 61438.7617,
+        "change_pct": 1.58
       }
     ]
   },
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 43421,
-        "usd": 46323,
-        "change_24h_pct": -1.35
+        "eur": 42109,
+        "usd": 45084,
+        "change_24h_pct": -3.32
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1452.97,
-        "usd": 1550.11,
-        "change_24h_pct": -0.87
+        "eur": 1393.0,
+        "usd": 1491.41,
+        "change_24h_pct": -4.31
       }
     ]
   },
@@ -64,32 +64,32 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.0669,
-        "change_pct": -0.58
+        "price": 1.071,
+        "change_pct": -0.19
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8352,
-        "change_pct": -0.44
+        "price": 0.8374,
+        "change_pct": -0.17
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9301,
-        "change_pct": -0.12
+        "price": 0.928,
+        "change_pct": -0.22
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 161.496,
-        "change_pct": -0.4
+        "price": 161.57,
+        "change_pct": 0.05
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 172.305,
-        "change_pct": -0.57
+        "price": 172.987,
+        "change_pct": -0.17
       },
       {
         "name": "US 10Y Rendite",
@@ -105,30 +105,6 @@
     "error": null,
     "data": [
       {
-        "title": "Automobilkrise: Warum der Mercedes-Deal den Industriestandort nicht rettet",
-        "summary": "Unternehmen und Arbeitnehmer haben für beide Seiten schmerzhafte Kompromisse vereinbart.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/mercedes-einigung-warum-der-deal-den-industriestandort-deutschland-nicht-rettet-201781768.html",
-        "source": "FAZ Wirtschaft",
-        "publisher": "FAZ",
-        "category": ""
-      },
-      {
-        "title": "Stimmungsbild: Umfrage zeigt – Es war es ein schlechtes Jahr für Deutschland",
-        "summary": "Krisen und Kriege im Ausland, hohe Energiepreise und AfD-Debatten im Inland: Die Deutschen schauen eher negativ auf 2026.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/stimmungsbild-umfrage-zeigt-es-war-es-ein-schlechtes-jahr-fuer-deutschland/100279239.html",
-        "source": "Handelsblatt",
-        "publisher": "Handelsblatt",
-        "category": ""
-      },
-      {
-        "title": "Iran bans sale of GTA 6 over violence and nudity",
-        "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-        "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "publisher": "BBC",
-        "category": ""
-      },
-      {
         "title": "Partner aus Fernost: Wie ein chinesischer Autohersteller Opel kapert",
         "summary": "Keine chinesische Automarke ist dieses Jahr in Europa so stark gewachsen wie Leapmotor.",
         "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/leapmotor-und-opel-wird-die-deutsche-traditionsmarke-von-chinesen-gekapert-201733176.html",
@@ -137,41 +113,65 @@
         "category": ""
       },
       {
-        "title": "Industrie: Grohe führte den japanischen Badhersteller Lixil einst in die Krise – jetzt wächst die Marke",
-        "summary": "Drei Milliarden Euro zahlte der Bau- und Sanitärkonzern Lixil für die deutsche Marke.",
-        "link": "https://www.handelsblatt.com/unternehmen/industrie-grohe-fuehrte-lixil-in-die-krise-jetzt-waechst-die-marke/100278593.html",
+        "title": "Serbien: Polizei nimmt Ex-Regierungschef Vucevic wegen Korruption fest",
+        "summary": "Es geht um Millionen Dinar für Land, auf dem nie eine Straße gebaut wurde.",
+        "link": "https://www.handelsblatt.com/politik/international/serbien-polizei-nimmt-ex-regierungschef-vucevic-wegen-korruption-fest/100279451.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "I asked an AI bot to make my phone calls. Here's what happened",
-        "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-        "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+        "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+        "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+        "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Wichtiger Verkehrsknoten: Deutsche Bahn kauft Leipziger Hauptbahnhof zurück",
-        "summary": "Die Bahn wird wieder Eigentürmerin des größten Kopfbahnhofs in Europa.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-accg-201792981.html",
+        "title": "Berliner Start-UP: Die Unternehmerin, die Victoria’s Secret ärgern will",
+        "summary": "Vivien Wysocki hat mit einer simplen Idee und cleverem Marketing ein Start-up aufgebaut.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/saint-sass-von-vivien-wysocki-die-unternehmerin-die-victoria-s-secret-aergern-will-accg-201780299.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Maschinenbau: Warum die Regierung der Trumpf-Chefin „wenig Hoffnung“ macht",
-        "summary": "Die Chefin des Laserspezialisten ist besorgt um die Lage des Landes.",
-        "link": "https://www.handelsblatt.com/unternehmen/industrie/maschinenbau-warum-die-regierung-der-trumpf-chefin-wenig-hoffnung-macht/100279235.html",
+        "title": "Bundesbank-Studie: Chinesische Konkurrenz wird zur erheblichen Belastung für Exporteure",
+        "summary": "Allein die deutschen Autoexporte haben sich seit 2022 mehr als halbiert.",
+        "link": "https://www.handelsblatt.com/politik/international/bundesbank-studie-china-nimmt-deutschen-exporteuren-ein-fuenftel-wachstum-weg/100279450.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-        "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-        "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+        "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+        "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+        "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publisher": "BBC",
+        "category": ""
+      },
+      {
+        "title": "Vermieten in Berlin: Die Enteignungsgefahr bleibt bestehen",
+        "summary": "Werden in Berlin bald Wohnungseigentümer enteignet?",
+        "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/berliner-enteignungsplaene-warum-die-gefahr-fuer-eigentuemer-bleibt-201783948.html",
+        "source": "FAZ Wirtschaft",
+        "publisher": "FAZ",
+        "category": ""
+      },
+      {
+        "title": "Luftfahrt: Lufthansa baut die Kernmarke des Konzerns um",
+        "summary": "Bis 2030 soll die Kurzstreckenflotte um fast 60 Jets schrumpfen.",
+        "link": "https://www.handelsblatt.com/unternehmen/dienstleister/luftfahrt-lufthansa-baut-die-kernmarke-des-konzerns-um/100272930.html",
+        "source": "Handelsblatt",
+        "publisher": "Handelsblatt",
+        "category": ""
+      },
+      {
+        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+        "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+        "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -183,28 +183,28 @@
     "error": null,
     "data": [
       {
-        "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-        "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
-        "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-        "source": "NASA Breaking News",
-        "publisher": "NASA",
-        "category": "Raumfahrt"
+        "title": "Time itself may have a tiny flaw that no clock can escape",
+        "summary": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain.",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+        "source": "ScienceDaily – Physik",
+        "publisher": "ScienceDaily",
+        "category": "Physik"
       },
       {
-        "title": "The shocking methane math of the data center boom",
-        "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas.",
-        "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-        "source": "MIT Technology Review",
-        "publisher": "MIT",
-        "category": "Technologie"
+        "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+        "summary": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-w Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+        "link": "https://www.nature.com/articles/s41586-026-11216-w",
+        "source": "Nature News",
+        "publisher": "Nature",
+        "category": "Forschung"
       },
       {
-        "title": "How lab-made lightning is making clean fertiliser",
-        "summary": "How plasma technology could transform the way we produce food",
-        "link": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels?ocid=global_future_rss",
-        "source": "BBC Future",
-        "publisher": "BBC",
-        "category": "Zukunft"
+        "title": "The Ten Best Science Books of 2026",
+        "summary": "From one woman’s quest to find 64 butterfly species to the history of radio astronomy, these new books grabbed the attention of our science team this year",
+        "link": "https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2026-180989935/",
+        "source": "Smithsonian",
+        "publisher": "Smithsonian",
+        "category": "Wissenschaft"
       }
     ]
   }

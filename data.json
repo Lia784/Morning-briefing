@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T12:44:00+00:00",
-  "date_label": "Monday, 21. December 2026",
+  "generated_at": "2026-12-22T12:28:07+00:00",
+  "date_label": "Tuesday, 22. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -8,32 +8,32 @@
       {
         "name": "DAX",
         "symbol": "^GDAXI",
-        "price": 25780.2109,
-        "change_pct": 1.24
+        "price": 25937.3105,
+        "change_pct": 0.58
       },
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": 7301.3301,
-        "change_pct": 1.46
+        "price": 7349.1602,
+        "change_pct": 0.66
       },
       {
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": 24888.1797,
-        "change_pct": 1.92
+        "price": 25017.2793,
+        "change_pct": 0.52
       },
       {
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6170.6099,
-        "change_pct": 0.82
+        "price": 6171.1802,
+        "change_pct": 0.18
       },
       {
         "name": "Nikkei 225",
         "symbol": "^N225",
-        "price": 61438.7617,
-        "change_pct": 1.58
+        "price": 61013.6016,
+        "change_pct": -0.69
       }
     ]
   },
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 42109,
-        "usd": 45084,
-        "change_24h_pct": -3.32
+        "eur": 42437,
+        "usd": 45415,
+        "change_24h_pct": 0.94
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1393.0,
-        "usd": 1491.41,
-        "change_24h_pct": -4.31
+        "eur": 1374.31,
+        "usd": 1470.75,
+        "change_24h_pct": -1.36
       }
     ]
   },
@@ -64,38 +64,38 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.071,
-        "change_pct": -0.19
+        "price": 1.0704,
+        "change_pct": 0.22
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8374,
-        "change_pct": -0.17
+        "price": 0.8359,
+        "change_pct": 0.05
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.928,
-        "change_pct": -0.22
+        "price": 0.9251,
+        "change_pct": -0.24
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 161.57,
-        "change_pct": 0.05
+        "price": 161.607,
+        "change_pct": -0.05
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 172.987,
-        "change_pct": -0.17
+        "price": 172.94,
+        "change_pct": 0.15
       },
       {
         "name": "US 10Y Rendite",
         "symbol": "^TNX",
-        "price": 4.979,
-        "change_pct": 0.16,
+        "price": 5.01,
+        "change_pct": 0.62,
         "unit": "%"
       }
     ]
@@ -105,73 +105,73 @@
     "error": null,
     "data": [
       {
-        "title": "Partner aus Fernost: Wie ein chinesischer Autohersteller Opel kapert",
-        "summary": "Keine chinesische Automarke ist dieses Jahr in Europa so stark gewachsen wie Leapmotor.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/leapmotor-und-opel-wird-die-deutsche-traditionsmarke-von-chinesen-gekapert-201733176.html",
+        "title": "Start-up SRTD: Vier mRNA-Gründer fordern BioNTech heraus",
+        "summary": "Impfstoffe gegen das Coronavirus machten die mRNA-Technologie berühmt.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/mrna-start-up-srtd-fordert-biontech-mit-neuer-technologie-heraus-accg-201734695.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Serbien: Polizei nimmt Ex-Regierungschef Vucevic wegen Korruption fest",
-        "summary": "Es geht um Millionen Dinar für Land, auf dem nie eine Straße gebaut wurde.",
-        "link": "https://www.handelsblatt.com/politik/international/serbien-polizei-nimmt-ex-regierungschef-vucevic-wegen-korruption-fest/100279451.html",
+        "title": "Sicherheit: Brandanschlag auf Rüstungsfirma in Süddeutschland vereitelt",
+        "summary": "Der mutmaßlich geplante Anschlag folgt auf eine Serie anderer Angriffe auf Rüstungsunternehmen.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/sicherheit-brandanschlag-auf-ruestungsfirma-in-deutschland-vereitelt/100279700.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-        "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-        "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "title": "UK government borrows less than expected in November",
+        "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+        "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Berliner Start-UP: Die Unternehmerin, die Victoria’s Secret ärgern will",
-        "summary": "Vivien Wysocki hat mit einer simplen Idee und cleverem Marketing ein Start-up aufgebaut.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/saint-sass-von-vivien-wysocki-die-unternehmerin-die-victoria-s-secret-aergern-will-accg-201780299.html",
+        "title": "Alarm in der Werkshalle: Notruf aus der Fabrik",
+        "summary": "Fällt die Produktion wegen einer defekten Maschine aus, geht der Schaden weit über die Kosten für das meist rasch zu beschaffende Ersatzteil hinaus.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/produktionsausfall-notruf-aus-der-fabrik-accg-201777609.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Bundesbank-Studie: Chinesische Konkurrenz wird zur erheblichen Belastung für Exporteure",
-        "summary": "Allein die deutschen Autoexporte haben sich seit 2022 mehr als halbiert.",
-        "link": "https://www.handelsblatt.com/politik/international/bundesbank-studie-china-nimmt-deutschen-exporteuren-ein-fuenftel-wachstum-weg/100279450.html",
+        "title": "AfD: Erneute Uneinigkeit in der Koalition: Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD eine Absage",
+        "summary": "Im Streit um die Prüfung eines AfD-Verbotsantrags legt sich der Kanzler mit der großen Mehrheit der Ministerpräsidenten der Länder an.",
+        "link": "https://www.handelsblatt.com/politik/deutschland/afd-merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage/100279612.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-        "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-        "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
       },
       {
-        "title": "Vermieten in Berlin: Die Enteignungsgefahr bleibt bestehen",
-        "summary": "Werden in Berlin bald Wohnungseigentümer enteignet?",
-        "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/berliner-enteignungsplaene-warum-die-gefahr-fuer-eigentuemer-bleibt-201783948.html",
+        "title": "Kleine modulare Reaktoren: Reiche hofft auf baldige Atomkraft-Wende",
+        "summary": "Die letzten deutschen Atomkraftwerke gingen 2023 vom Netz.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/kleine-modulare-reaktoren-katherina-reiche-hofft-auf-baldige-atomkraft-wende-accg-201798987.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Luftfahrt: Lufthansa baut die Kernmarke des Konzerns um",
-        "summary": "Bis 2030 soll die Kurzstreckenflotte um fast 60 Jets schrumpfen.",
-        "link": "https://www.handelsblatt.com/unternehmen/dienstleister/luftfahrt-lufthansa-baut-die-kernmarke-des-konzerns-um/100272930.html",
+        "title": "Ranking: Nur wenige Unternehmen aus Europa: Das sind die größten Rüstungskonzerne der Welt",
+        "summary": "Weltweit wächst die Nachfrage nach Panzern, Kampfjets und Raketen.",
+        "link": "https://www.handelsblatt.com/unternehmen/industrie/verteidigung-das-sind-die-zehn-groessten-ruestungskonzerne-der-welt/100116218.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
       },
       {
-        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-        "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-        "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+        "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+        "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+        "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
@@ -183,28 +183,28 @@
     "error": null,
     "data": [
       {
-        "title": "Time itself may have a tiny flaw that no clock can escape",
-        "summary": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain.",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-        "source": "ScienceDaily – Physik",
-        "publisher": "ScienceDaily",
-        "category": "Physik"
+        "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+        "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompan…",
+        "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+        "source": "NASA Breaking News",
+        "publisher": "NASA",
+        "category": "Raumfahrt"
       },
       {
-        "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
-        "summary": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-w Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
-        "link": "https://www.nature.com/articles/s41586-026-11216-w",
+        "title": "What is the function of consciousness? The answer could shape AI",
+        "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7 What is the function of consciousness?",
+        "link": "https://www.nature.com/articles/d41586-026-04185-7",
         "source": "Nature News",
         "publisher": "Nature",
         "category": "Forschung"
       },
       {
-        "title": "The Ten Best Science Books of 2026",
-        "summary": "From one woman’s quest to find 64 butterfly species to the history of radio astronomy, these new books grabbed the attention of our science team this year",
-        "link": "https://www.smithsonianmag.com/science-nature/the-ten-best-science-books-of-2026-180989935/",
-        "source": "Smithsonian",
-        "publisher": "Smithsonian",
-        "category": "Wissenschaft"
+        "title": "The Download: Changing Hollywood’s longevity narrative",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology.",
+        "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+        "source": "MIT Technology Review",
+        "publisher": "MIT",
+        "category": "Technologie"
       }
     ]
   }

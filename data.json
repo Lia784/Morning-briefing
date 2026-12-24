@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T12:01:58+00:00",
-  "date_label": "Wednesday, 23. December 2026",
+  "generated_at": "2026-12-24T12:11:15+00:00",
+  "date_label": "Thursday, 24. December 2026",
   "indices": {
     "status": "ok",
     "error": null,
@@ -8,32 +8,32 @@
       {
         "name": "DAX",
         "symbol": "^GDAXI",
-        "price": 26318.8906,
-        "change_pct": 2.06
+        "price": 26305.6191,
+        "change_pct": 1.41
       },
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
-        "price": NaN,
-        "change_pct": NaN
+        "price": 7378.4399,
+        "change_pct": 0.82
       },
       {
         "name": "Nasdaq",
         "symbol": "^IXIC",
-        "price": NaN,
-        "change_pct": NaN
+        "price": 25028.9609,
+        "change_pct": 1.14
       },
       {
         "name": "Euro Stoxx 50",
         "symbol": "^STOXX50E",
-        "price": 6242.8599,
-        "change_pct": 1.34
+        "price": 6241.5,
+        "change_pct": 0.0
       },
       {
         "name": "Nikkei 225",
         "symbol": "^N225",
-        "price": 60196.6289,
-        "change_pct": -2.02
+        "price": 60615.3906,
+        "change_pct": 0.7
       }
     ]
   },
@@ -44,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 44182,
-        "usd": 47189,
-        "change_24h_pct": 4.44
+        "eur": 45154,
+        "usd": 48272,
+        "change_24h_pct": 2.17
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1421.2,
-        "usd": 1518.16,
-        "change_24h_pct": 3.53
+        "eur": 1461.44,
+        "usd": 1562.33,
+        "change_24h_pct": 2.72
       }
     ]
   },
@@ -64,38 +64,38 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.0684,
-        "change_pct": -0.21
+        "price": 1.0693,
+        "change_pct": -0.09
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8372,
-        "change_pct": -0.06
+        "price": 0.8364,
+        "change_pct": 0.02
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9252,
-        "change_pct": -0.15
+        "price": 0.9246,
+        "change_pct": -0.1
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 161.756,
-        "change_pct": 0.04
+        "price": 161.956,
+        "change_pct": 0.21
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 172.763,
-        "change_pct": -0.18
+        "price": 173.106,
+        "change_pct": 0.1
       },
       {
         "name": "US 10Y Rendite",
         "symbol": "^TNX",
-        "price": 5.01,
-        "change_pct": 0.62,
+        "price": 5.028,
+        "change_pct": 0.34,
         "unit": "%"
       }
     ]
@@ -105,17 +105,65 @@
     "error": null,
     "data": [
       {
-        "title": "Hemdenhersteller Olymp: „Wir haben keine Verkaufspläne“",
-        "summary": "Bevor Mark Bezner die Führung des Hemdenherstellers Olymp an seinen Sohn Louis übergibt, will er der Marke Eterna neues Leben einhauchen.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/olymp-chef-mark-bezner-wie-sohn-louis-soll-in-fuenf-jahren-uebernehmen-soll-accg-201761161.html",
+        "title": "Sechs Richtige: 15 Lotto-Millionäre in Hessen im Jahr 2026",
+        "summary": "Vier Millionengewinne allein im Oktober, sechsmal sechs Richtige in Waldeck-Frankenberg: Hessen hatte im zu Ende gehenden Jahr viel Lotto-Glück.",
+        "link": "https://www.faz.net/aktuell/rhein-main/wirtschaft/15-neue-lotto-millionaere-2026-in-hessen-accg-201804262.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "+++ Nahost-Konflikt +++: Iran verbaute offenbar Nvidia-Chips in Drohnen",
-        "summary": "Eisenkot sieht keine akute Chemiewaffengefahr durch den Iran +++ Huthi: Ein Toter bei Luftangriff auf Markt im Jemen +++ Beirut: Hisbollah-Anhänger blockieren Straßen +++ Der Newsblog.",
-        "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-verbaute-offenbar-nvidia-chips-in-drohnen/100136895.html",
+        "title": "+++ Ukraine-Krieg +++: Merz für Ausweitung der Weihnachtswaffenruhe in der Ukraine",
+        "summary": "Selenskyj schlägt Verlängerung der Waffenruhe vor +++ Russland und Ukraine tauschen erneut Leichen getöteter Soldaten aus +++ Russland meldet einzelne Verstöße gegen Waffenruhe +++ Der Newsblog.",
+        "link": "https://www.handelsblatt.com/politik/international/ukraine-merz-fuer-ausweitung-der-weihnachtswaffenruhe-in-der-ukraine/27982126.html",
+        "source": "Handelsblatt",
+        "publisher": "Handelsblatt",
+        "category": ""
+      },
+      {
+        "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+        "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+        "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publisher": "BBC",
+        "category": ""
+      },
+      {
+        "title": "Russische Stagnation: Putin spart, aber nicht am Krieg",
+        "summary": "In Moskaus Zentrum glitzert die Neujahrsdekoration, doch viele Schaufenster bleiben dunkel.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/russlands-wirtschaft-stagniert-putin-spart-nicht-am-krieg-accg-201795107.html",
+        "source": "FAZ Wirtschaft",
+        "publisher": "FAZ",
+        "category": ""
+      },
+      {
+        "title": "China: Pop Mart muss jetzt beweisen, dass es mehr kann als Labubu",
+        "summary": "Labubu hat Pop Mart weltweit bekannt gemacht, doch der Boom um die Plüschfigur ist vorbei.",
+        "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/china-pop-mart-muss-jetzt-beweisen-dass-es-mehr-kann-als-labubu/100274387.html",
+        "source": "Handelsblatt",
+        "publisher": "Handelsblatt",
+        "category": ""
+      },
+      {
+        "title": "US and China agree to extend trade truce by six months",
+        "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publisher": "BBC",
+        "category": ""
+      },
+      {
+        "title": "Infineon-Chef Hanebeck: „Wir sind nicht von der deutschen Autoindustrie abhängig“",
+        "summary": "Infineon-Chef Hanebeck leitet den größten deutschen Chiphersteller.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/infineon-chef-jochen-hanebeck-wir-sind-nicht-von-der-deutschen-autoindustrie-abhaengig-accg-201799786.html",
+        "source": "FAZ Wirtschaft",
+        "publisher": "FAZ",
+        "category": ""
+      },
+      {
+        "title": "Immobilien: Vorbild Bayreuth? Günstige Mieten werden zur Herausforderung",
+        "summary": "In der Wagnerstadt sorgen kommunale und genossenschaftliche Unternehmen für Wohnraum mit sozialverträglichen Mieten.",
+        "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-vorbild-bayreuth-guenstige-mieten-werden-zur-herausforderung/100274093.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
@@ -127,54 +175,6 @@
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
-      },
-      {
-        "title": "Spenden: Die Kunst des Gebens",
-        "summary": "Wer spendet, tut nicht nur anderen etwas Gutes, sondern auch sich selbst.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/spenden-zu-weihnachten-warum-grosszuegigkeit-und-kalkuel-sich-nicht-ausschliessen-201801429.html",
-        "source": "FAZ Wirtschaft",
-        "publisher": "FAZ",
-        "category": ""
-      },
-      {
-        "title": "Girokonto kündigen: So lösen Sie Ihr Konto bei der Bank auf",
-        "summary": "Was kostet es Bankkunden, ihr Girokonto bei der Deutschen Bank, Sparkasse und Co.",
-        "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/girokonto-kuendigen-so-loesen-sie-ihr-konto-bei-der-bank-auf/28675474.html",
-        "source": "Handelsblatt",
-        "publisher": "Handelsblatt",
-        "category": ""
-      },
-      {
-        "title": "Why new US chip controls will be all but impossible to enforce",
-        "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-        "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "publisher": "BBC",
-        "category": ""
-      },
-      {
-        "title": "Verne: Autonome Testfahrten in Berlin ab Frühjahr geplant",
-        "summary": "In anderen Teilen der Welt gibt es längst fahrerlose Taxis.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/fahrerlose-taxis-testfahrten-ab-fruehjahr-in-berlin-geplant-accg-201801814.html",
-        "source": "FAZ Wirtschaft",
-        "publisher": "FAZ",
-        "category": ""
-      },
-      {
-        "title": "Rohstoff: Russlands Ölförderung sinkt 2026 auf niedrigsten Stand seit 17 Jahren",
-        "summary": "Einnahmen aus dem Energiebereich sind wichtig für Russland, um den Krieg in der Ukraine zu finanzieren.",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoff-russlands-oelfoerderung-sinkt-auf-niedrigsten-stand-seit-17-jahren/100279969.html",
-        "source": "Handelsblatt",
-        "publisher": "Handelsblatt",
-        "category": ""
-      },
-      {
-        "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-        "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-        "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "publisher": "BBC",
-        "category": ""
       }
     ]
   },
@@ -183,28 +183,28 @@
     "error": null,
     "data": [
       {
-        "title": "Honeybee semen contains a secret weapon against a deadly parasite",
-        "summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide.",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-        "source": "ScienceDaily – Tiere",
-        "publisher": "ScienceDaily",
-        "category": "Biologie"
+        "title": "The shark that sparked a 90-year murder mystery",
+        "summary": "The case brought \"shark attacks\" into public consciousness",
+        "link": "https://www.bbc.com/future/article/20261218-the-shark-the-severed-arm-and-the-90-year-murder-mystery?ocid=global_future_rss",
+        "source": "BBC Future",
+        "publisher": "BBC",
+        "category": "Zukunft"
       },
       {
-        "title": "Vértice in Madrid, Spain",
-        "summary": "Not every monument needs bronze muscles or a stone pedestal to make a statement.",
-        "link": "https://www.atlasobscura.com/places/vertice",
-        "source": "Atlas Obscura",
-        "publisher": "Atlas Obscura",
-        "category": "Entdeckung"
+        "title": "The problem with crop-based jet fuel",
+        "summary": "Jet fuel prices have basically doubled over the past year.",
+        "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+        "source": "MIT Technology Review",
+        "publisher": "MIT",
+        "category": "Technologie"
       },
       {
-        "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-        "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec.",
-        "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-        "source": "NASA Breaking News",
-        "publisher": "NASA",
-        "category": "Raumfahrt"
+        "title": "Improving our historical record",
+        "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-w Causal relationships.",
+        "link": "https://www.nature.com/articles/d41586-026-04093-w",
+        "source": "Nature News",
+        "publisher": "Nature",
+        "category": "Forschung"
       }
     ]
   }

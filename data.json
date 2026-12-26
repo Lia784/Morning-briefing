@@ -1,15 +1,27 @@
 {
-  "generated_at": "2026-12-25T11:58:49+00:00",
-  "date_label": "Friday, 25. December 2026",
+  "generated_at": "2026-12-26T11:29:59+00:00",
+  "date_label": "Saturday, 26. December 2026",
   "indices": {
     "status": "ok",
-    "error": "Teilweise nicht verfügbar: ^GDAXI, ^IXIC",
+    "error": null,
     "data": [
+      {
+        "name": "DAX",
+        "symbol": "^GDAXI",
+        "price": 26305.6191,
+        "change_pct": 1.41
+      },
       {
         "name": "S&P 500",
         "symbol": "^GSPC",
         "price": 7430.9302,
         "change_pct": 0.71
+      },
+      {
+        "name": "Nasdaq",
+        "symbol": "^IXIC",
+        "price": 25187.1504,
+        "change_pct": 0.63
       },
       {
         "name": "Euro Stoxx 50",
@@ -32,16 +44,16 @@
       {
         "name": "Bitcoin",
         "symbol": "BTC",
-        "eur": 47006,
-        "usd": 50344,
-        "change_24h_pct": 4.08
+        "eur": 46000,
+        "usd": 49238,
+        "change_24h_pct": -1.87
       },
       {
         "name": "Ethereum",
         "symbol": "ETH",
-        "eur": 1500.99,
-        "usd": 1607.58,
-        "change_24h_pct": 2.77
+        "eur": 1468.77,
+        "usd": 1572.17,
+        "change_24h_pct": -2.04
       }
     ]
   },
@@ -52,32 +64,32 @@
       {
         "name": "EUR/USD",
         "symbol": "EURUSD=X",
-        "price": 1.0716,
-        "change_pct": 0.39
+        "price": 1.0675,
+        "change_pct": -0.26
       },
       {
         "name": "EUR/GBP",
         "symbol": "EURGBP=X",
-        "price": 0.8361,
-        "change_pct": -0.12
+        "price": 0.8371,
+        "change_pct": 0.09
       },
       {
         "name": "EUR/CHF",
         "symbol": "EURCHF=X",
-        "price": 0.9223,
-        "change_pct": -0.14
+        "price": 0.9236,
+        "change_pct": -0.21
       },
       {
         "name": "USD/JPY",
         "symbol": "JPY=X",
-        "price": 161.8,
-        "change_pct": -0.01
+        "price": 161.809,
+        "change_pct": 0.12
       },
       {
         "name": "EUR/JPY",
         "symbol": "EURJPY=X",
-        "price": 172.8,
-        "change_pct": 0.07
+        "price": 172.685,
+        "change_pct": -0.15
       },
       {
         "name": "US 10Y Rendite",
@@ -93,17 +105,41 @@
     "error": null,
     "data": [
       {
-        "title": "Krise der Haltung: Hat das Schwein noch eine Zukunft?",
-        "summary": "Mit jedem Mastschwein, das hierzulande den Stall verlässt, machen Bauern Verlust.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/tierhalter-in-der-krise-hat-das-schwein-in-deutschland-noch-zukunft-accg-201787656.html",
+        "title": "Hanks Welt: Warum wir falsche Prognosen nötig haben",
+        "summary": "Wirtschaftsprognosen liegen oft daneben.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/hanks-welt/warum-wir-falsche-prognosen-noetig-haben-accg-201796265.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "Wohnungsbau: Diese vier Projekte muss die Bauministerin 2027 angehen",
-        "summary": "Verena Hubertz hat die versprochene Wende im Bausektor noch nicht geschafft: Es entstehen zu langsam neue Wohnungen.",
-        "link": "https://www.handelsblatt.com/politik/deutschland/wohnungsbau-diese-vier-projekte-muss-die-bauministerin-2027-angehen/100275988.html",
+        "title": "Kuba: US-Kriegsschiff vor Kuba – US-Militär hält sich bedeckt",
+        "summary": "An Heiligabend beobachten Kreuzfahrt-Touristen ein Schiff der US-Marine vor Kuba – inmitten der Spannungen zwischen beiden Ländern weckt dies neue Spekulationen um Washingtons Pläne.",
+        "link": "https://www.handelsblatt.com/politik/international/kuba-us-kriegsschiff-vor-kuba-us-militaer-haelt-sich-bedeckt/100280318.html",
+        "source": "Handelsblatt",
+        "publisher": "Handelsblatt",
+        "category": ""
+      },
+      {
+        "title": "China warns of global economic chaos over US chip law",
+        "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+        "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "publisher": "BBC",
+        "category": ""
+      },
+      {
+        "title": "Soziale Medien: „Die Dauer allein definiert keine Sucht“",
+        "summary": "Von sozialen Medien sind viele Menschen überfordert.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/soziale-medien-wann-wird-nutzung-zur-sucht-accg-201760376.html",
+        "source": "FAZ Wirtschaft",
+        "publisher": "FAZ",
+        "category": ""
+      },
+      {
+        "title": "Euro: Gekommen, um zu bleiben – 25 Jahre Euro-Bargeld",
+        "summary": "Als der Euro 2002 in die Geldbeutel kam, wurde Teuro zum Wort des Jahres.",
+        "link": "https://www.handelsblatt.com/finanzen/geldpolitik/euro-gekommen-um-zu-bleiben-25-jahre-euro-bargeld/100280306.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
@@ -117,17 +153,17 @@
         "category": ""
       },
       {
-        "title": "Wirtschaftsspionage: Kundschafter der Konkurrenz",
-        "summary": "Die Stasi setzte auf „Romeo-Agenten“.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wirtschaftsspionage-der-fall-nvidia-beleuchtet-eine-uralte-methode-neu-accg-201754967.html",
+        "title": "Miniaturhäuser: Da baut sich was zusammen",
+        "summary": "Gartenzimmer und Küchen zum Zusammenkleben, viktorianische Wohnszenen in XXS – vor allem junge Erwachsene begeistern sich für Miniaturhäuser.",
+        "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/book-nooks-warum-die-generation-miete-im-kleinen-baut-accg-201795065.html",
         "source": "FAZ Wirtschaft",
         "publisher": "FAZ",
         "category": ""
       },
       {
-        "title": "M&A-Markt: Das Jahr der Übernahmen – Was Experten 2027 für Deutschland erwarten",
-        "summary": "Rechenzentren, Konzernabspaltungen und Beteiligungsgesellschaften unter Verkaufsdruck: Die Banker gehen von weiteren Großdeals aus.",
-        "link": "https://www.handelsblatt.com/finanzen/maerkte/ma-markt-das-jahr-der-uebernahmen-was-experten-fuer-deutschland-erwarten/100274044.html",
+        "title": "Verteidigung: Finnland: Mutmaßliche Luftraumverletzung durch Russland",
+        "summary": "Die finnische Luftwaffe hatte am Mittwoch eine mutmaßlich russische Rakete über dem Zentrum Finnlands abgeschossen.",
+        "link": "https://www.handelsblatt.com/politik/international/verteidigung-finnland-mutmassliche-luftraumverletzung-durch-russland/100280312.html",
         "source": "Handelsblatt",
         "publisher": "Handelsblatt",
         "category": ""
@@ -139,30 +175,6 @@
         "source": "BBC Business",
         "publisher": "BBC",
         "category": ""
-      },
-      {
-        "title": "Live-Entertainment-Riese: Der Milliardenplan von Eventim",
-        "summary": "Europas größter Ticketing- und Livekonzern will noch viel größer werden.",
-        "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cts-eventim-klaus-peter-schulenbergs-plan-fuer-eine-milliarde-euro-ebitda-bis-2030-accg-201787701.html",
-        "source": "FAZ Wirtschaft",
-        "publisher": "FAZ",
-        "category": ""
-      },
-      {
-        "title": "+++ Nahost-Konflikt +++: Iran zerstört US-Seedrohne in Straße von Hormus",
-        "summary": "Kuwait meldet erneut Abwehr feindlicher Drohnen +++ Huthi melden Angriffe auf Saudi-Arabien +++ Israel nimmt Krypto-Geldbörsen ins Visier +++ Der Newsblog.",
-        "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-meldet-erneute-explosionen-an-tankern/100136895.html",
-        "source": "Handelsblatt",
-        "publisher": "Handelsblatt",
-        "category": ""
-      },
-      {
-        "title": "US and China agree to extend trade truce by six months",
-        "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "publisher": "BBC",
-        "category": ""
       }
     ]
   },
@@ -171,28 +183,28 @@
     "error": "Quellen nicht erreichbar: Nature News",
     "data": [
       {
-        "title": "Scientists discover a hidden weakness in “forever chemicals”",
-        "summary": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat.",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-        "source": "ScienceDaily – Geowissenschaften",
+        "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+        "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice.",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+        "source": "ScienceDaily – Neurowissenschaft",
         "publisher": "ScienceDaily",
-        "category": "Erde"
+        "category": "Neurowissenschaft"
       },
       {
-        "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-        "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-        "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+        "title": "As A.I. Races Through Famous Unsolved Math Problems, Young Researchers Worry They'll Be Sacrificed to the Spectacle",
+        "summary": "Artificial intelligence has shattered business as usual in math.",
+        "link": "https://www.smithsonianmag.com/science-nature/as-ai-races-through-famous-unsolved-math-problems-young-researchers-worry-theyll-be-sacrificed-to-the-spectacle-180990038/",
+        "source": "Smithsonian",
+        "publisher": "Smithsonian",
+        "category": "Wissenschaft"
+      },
+      {
+        "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+        "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+        "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
         "source": "NASA Breaking News",
         "publisher": "NASA",
         "category": "Raumfahrt"
-      },
-      {
-        "title": "Stone Bridge (Камен Мост) in Shkupi, North Macedonia",
-        "summary": "Crossing the Vardar River in the heart of Skopje, the Stone Bridge has connected the two sides of the city for centuries.",
-        "link": "https://www.atlasobscura.com/places/stone-bridge",
-        "source": "Atlas Obscura",
-        "publisher": "Atlas Obscura",
-        "category": "Entdeckung"
       }
     ]
   }
